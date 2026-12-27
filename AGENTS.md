@@ -30,7 +30,7 @@
   - Modul lapak (dasar, meja, atap, kompor): `≤ 3.000` tri per mesh.
   - Bangunan latar dan struktur besar: `≤ 5.000` tri per mesh.
   - Batas absolut: `≤ 10.000` tri per mesh. Jika struktur butuh lebih (mis. gerbang, panggung), rakit dari beberapa mesh yang masing-masing di bawah batas.
-- **Skala & performa:** Acuan avatar R15 (±5 stud), `StreamingEnabled` aktif, mesh statis di-anchor dengan collision sederhana (Box/Cylinder).
+- **Skala & performa:** Acuan avatar R15 (5,40 stud, preset Consistent Gameplay), `StreamingEnabled` aktif, mesh statis di-anchor dengan collision sederhana (Box/Cylinder).
 
 ## Kamus Warna NMT (Sumber Tunggal)
 Sumber kode: `ReplicatedStorage/Shared/Palette`.
@@ -49,6 +49,12 @@ Sumber kode: `ReplicatedStorage/Shared/Palette`.
 
 - Langit malam ditangani `Atmosphere`, bukan warna mesh.
 - Tabel di atas adalah satu-satunya sumber warna; jika butuh warna baru, turunkan dari empat warna inti (Krem hangat, Merah lampion, Kayu gelap, Emas), jangan menambah hue baru sembarangan.
+
+## Pagar Anti-Scope-Creep (MVP)
+- Tata letak stasiun per booth terkunci (preset); tidak ada fitur bebas geser posisi stasiun di MVP.
+- Maksimal 1 `ProximityPrompt` per stasiun racik/topping (gunakan panel tombol pilihan besar `>=56 px`, jangan menumpuk prompt per bahan).
+- Semua mekanik timing/presisi wajib punya grace window minimal `1,0–1,5` detik agar ramah latensi HP.
+- Saat co-op aktif (Minggu 5), `Owner` wajib punya aksi cepat **"Keluarkan Helper"** (anti-griefing halus).
 
 ## Larangan
 - Tidak ada R6 (wajib R15 Only).

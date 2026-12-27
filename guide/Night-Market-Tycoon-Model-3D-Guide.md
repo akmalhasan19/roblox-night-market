@@ -1,7 +1,7 @@
 # Night Market Tycoon — Panduan Detail Model 3D
 
 > Dibuat: 9 Desember 2026 · Status: DRAFT pendamping blueprint · Terkait: Bagian 8.1 blueprint utama
-> Semua isi file ini berstatus 🎯 (keputusan desain pemilik proyek + saran AI), bukan data platform.
+> Semua isi file ini berstatus 🎯 (keputusan desain pemilik proyek + saran AI), bukan data platform — kecuali angka skala avatar & proporsi wilayah di Bagian 2 dan 6 yang sudah diverifikasi lewat uji greybox v7–v9 dan playtest R15 (27 Des 2026).
 > Format pencatatan: **naratif per kategori + contoh model** (pilihan pemilik, 9 Des 2026).
 
 ## 0. Log keputusan sesi gaya visual
@@ -29,7 +29,7 @@ Night Market Tycoon adalah **karnaval malam di bawah cahaya lampion**: energi fa
 
 1. **Tingkat budget geometri.** Prop kecil (alat masak, dekorasi, makanan) 200–1.500 tri. Modul lapak (dasar, meja, atap, kompor) maksimal 3.000 tri per mesh. Bangunan latar dan struktur besar maksimal 5.000 tri per mesh. Batas absolut tetap 10.000 segitiga per mesh (batas default Assistant ✅). Jika satu struktur butuh lebih (mis. gerbang, panggung), rakit dari **beberapa mesh** yang masing-masing di bawah batas, jangan satu mesh raksasa.
 2. **Hero props (PBR boleh).** Hanya tiga objek ini yang boleh memakai normal map + tekstur hand-painted penuh: **Gerbang Pasar**, **Panggung Festival**, dan **Papan Street Goal/Gong**. Semua mesh lain memakai material bawaan Roblox + tekstur flat kecil (≤512×512) bila perlu. Alasan: geometri hemat + tekstur menanggung detail = gaya semi-real tetap tercapai tanpa mengorbankan FPS ponsel.
-3. **Skala dunia.** Acuan: avatar R15 tinggi ±5 stud. Semua proporsi diukur terhadap itu: meja counter tinggi 3 stud (dada avatar), pintu/bukaan tinggi 7 stud, lampion gantung diameter 1,2–2 stud, gerbang tinggi 22–26 stud. Dunia dirancang untuk kamera karakter klasik Roblox, bukan kamera bird-eye.
+3. **Skala dunia.** Acuan teruji (playtest R15, preset **Consistent Gameplay**, 27 Des 2026): avatar R15 tinggi aktual **5,40 stud** dari dasar kaki ke puncak kepala (`BodyHeightScale` 0,8765, `HipHeight` 1,80 stud). Semua proporsi diukur terhadap itu: meja counter tinggi 3 stud (±55,6% tinggi avatar / rasio 1 : 1,80, jatuh di area dada bawah–perut atas), pintu/bukaan tinggi 7 stud, lampion gantung diameter 1,2–2 stud, gerbang tinggi 22–26 stud (greybox teruji 25 stud), serta elevasi bertingkat jalan 0,60 stud → kaki lima 1,00 stud → dasar lapak 1,35 stud. Dunia dirancang untuk kamera karakter klasik Roblox (orientasi spawn awal -8° ke gerbang, jarak ±12,5 stud), bukan kamera bird-eye.
 4. **Siluet dulu, detail kemudian.** Setiap model mulai dari blok bentuk besar; detail kecil (paku, gesper, engsel) hanya boleh ada sebagai tekstur atau part kecil tambahan, tidak pernah sebagai tambahan segitiga besar.
 5. **Sudut membulat.** Bevel/rounding pada edge yang sering dilihat kamera dekat (meja, kompor, papan nama). Edge tegas hanya untuk elemen karnaval yang memang geometris (bendera segitiga, stripe kanopi).
 6. **Collision murah.** Semua mesh statis di-anchor; collision pakai Box/Cylinder sederhana, bukan mesh collision, kecuali untuk jalan.
@@ -98,9 +98,9 @@ Semua hidangan muncul dengan hook VFX uap/kilau kecil (Bagian 8.4), dan bentuk m
 
 ## 6. Lingkungan — wilayah 1 MVP
 
-Feel wilayah: **jalan festival malam yang tertutup untuk para pengunjung** — aspal hangat, kaki lima, dan langit-langit "hiasan" berupa tali bunting yang menghubungkan tiang ke tiang. Proporsi jalan: koridor utama lebar 16 stud, kaki lima/koridor lapak 6 stud per sisi (angka awal 🎯, diuji saat vertical slice minggu 2–4).
+Feel wilayah: **jalan festival malam yang tertutup untuk para pengunjung** — aspal hangat, kaki lima, dan langit-langit "hiasan" berupa tali bunting yang menghubungkan tiang ke tiang. Proporsi wilayah hasil uji greybox v7 (terverifikasi di Studio): koridor jalan utama lebar **16 stud** dengan panjang **204 stud**, kaki lima **6 stud** per sisi, ruang **forecourt 22 stud** di belakang Gerbang Pasar sebelum barisan lapak depan, **celah tengah 14 stud** di sisi kanan yang membuka **gang samping sepanjang 78 stud** (lebar jalan gang 10 stud + kaki lima 2 stud per sisi untuk 4 anchor lapak cadangan), serta **elevasi bertingkat 0,60 / 1,00 / 1,35 stud** (permukaan aspal jalan 0,60 stud, kaki lima 1,00 stud, dasar lapak 1,35 stud).
 
-- **Jalan Pasar.** Aspal hangat #3B3835 dengan garis tekstur patch bekas perbaikan; marka tidak perlu. 200 tri per tile 8×8 stud (modular, di-tile). Concrete.
+- **Jalan Pasar.** Aspal hangat #3B3835 dengan garis tekstur patch bekas perbaikan; marka tidak perlu. Elevasi permukaan aspal 0,60 stud (diikuti kaki lima 1,00 stud dan dasar lapak 1,35 stud), panjang jalur utama 204 stud + gang samping 78 stud. 200 tri per tile 8×8 stud (modular, di-tile). Concrete.
 - **Bangunan Latar (rumah toko).** Fasad rumah toko dua lantai tinggi 18–22 stud, kedalaman hanya 6 stud (fasad tipis, tidak bisa dimasuki), warna kayu gelap-krem berselang, jendela menyala bohlam #FFD98A. Variasi via 3 tekstur fasad berbeda, bukan 3 mesh baru. ≤5.000 tri per mesh fasad. Feel: tembok kota tua yang menahan malam — latar yang membuat jalan terasa "dalam".
 - **Tiang Lampu Tali.** Tiang kayu gelap 9 stud dengan tali bunting melengkung ke tiang sebelahnya: bendera segitiga merah-krem dan satu bohlam emas menggantung di tengah tali. Ini elemen penyatu seluruh jalan. 800 tri per set tiang+tali. Feel: langit-langit festival.
 - **Tenda Karnaval.** Tenda puncak 8×8×7 stud untuk lapak spesial/event: atap cone stripe merah-krem dengan bendera puncak, dinding terpal krem terbuka. 2.500 tri. Feel: "di sini ada sesuatu spesial".
