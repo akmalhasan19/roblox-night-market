@@ -1,0 +1,22 @@
+{
+  "place": "Night Market Tycoon",
+  "placeId": 110209085425031,
+  "creatorUserId": 164191905,
+  "targetFolder": "ServerStorage.AssetTemplates.Environment",
+  "workspaceFolder": "Workspace.Environment.Wave4B3",
+  "uploadedAt": "2026-12-30",
+  "pipeline": "open_cloud_invoke model/fbx + insert_asset + Luau normalize",
+  "signageImageIds": {
+    "NMT_Sign_Panggung": "rbxassetid://95669291039293",
+    "NMT_Backdrop_Panggung": "rbxassetid://71053638460637",
+    "NMT_Sign_Bianglala": "rbxassetid://105891944766571"
+  },
+  "models": {
+    "NMT_Env_Panggung": { "modelId": 80999595477016, "status": "Approved", "tris": 3944, "isPackage": true },
+    "NMT_Env_BangkuPenonton": { "modelId": 120580544717237, "status": "Approved", "tris": 264, "isPackage": true },
+    "NMT_Env_Bianglala_Base": { "modelId": 100684800720111, "status": "Approved", "tris": 1344, "isPackage": true },
+    "NMT_Env_Bianglala_AFrame": { "modelId": 79535672394058, "status": "Approved", "tris": 448, "isPackage": true },
+    "NMT_Env_Bianglala_Wheel": { "modelId": 110388443436038, "status": "Approved", "tris": 4000, "isPackage": true },
+    "NMT_Env_Bianglala_Gondola": { "modelId": 75648552302815, "status": "Approved", "tris": 176, "isPackage": true }
+  }
+}

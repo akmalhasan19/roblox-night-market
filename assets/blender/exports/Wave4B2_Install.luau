@@ -34,24 +34,49 @@ for _, name in ipairs(required) do
 end
 
 -- Normalisasi template ke origin bottom-center, Anchored=true, CollisionFidelity=Box
+local function getWorldBounds(model: Model): (Vector3, Vector3)
+	local minX, minY, minZ = math.huge, math.huge, math.huge
+	local maxX, maxY, maxZ = -math.huge, -math.huge, -math.huge
+	for _, d in ipairs(model:GetDescendants()) do
+		if d:IsA("BasePart") then
+			local h = d.Size / 2
+			for _, c in ipairs({
+				Vector3.new(h.X, h.Y, h.Z), Vector3.new(-h.X, h.Y, h.Z),
+				Vector3.new(h.X, -h.Y, h.Z), Vector3.new(h.X, h.Y, -h.Z),
+				Vector3.new(-h.X, -h.Y, h.Z), Vector3.new(-h.X, h.Y, -h.Z),
+				Vector3.new(h.X, -h.Y, -h.Z), Vector3.new(-h.X, -h.Y, -h.Z),
+			}) do
+				local w = d.CFrame:PointToWorldSpace(c)
+				minX, minY, minZ = math.min(minX, w.X), math.min(minY, w.Y), math.min(minZ, w.Z)
+				maxX, maxY, maxZ = math.max(maxX, w.X), math.max(maxY, w.Y), math.max(maxZ, w.Z)
+			end
+		end
+	end
+	return Vector3.new(minX, minY, minZ), Vector3.new(maxX, maxY, maxZ)
+end
+
 for _, name in ipairs(required) do
 	local tpl = envTpl:FindFirstChild(name) :: Model
-	local cf, sz = tpl:GetBoundingBox()
-	tpl:PivotTo(CFrame.new(tpl:GetPivot().Position - Vector3.new(cf.Position.X, cf.Position.Y - sz.Y * 0.5, cf.Position.Z)))
+	tpl:PivotTo(CFrame.new(tpl:GetPivot().Position))
+	tpl.WorldPivot = CFrame.new(0, 0, 0)
+	local minV, maxV = getWorldBounds(tpl)
+	local center = (minV + maxV) / 2
+	local bottomCenter = Vector3.new(center.X, minV.Y, center.Z)
 	for _, d in ipairs(tpl:GetDescendants()) do
 		if d:IsA("BasePart") then
+			d.CFrame = CFrame.new(-bottomCenter) * d.CFrame
 			d.Anchored = true
 			if d:IsA("MeshPart") then
 				pcall(function() d.CollisionFidelity = Enum.CollisionFidelity.Box end)
 			end
-			if d.Name:find("_Daun") or d.Name:find("_Bohlam") or d.Name:find("_Lentera") then
+			if d.Name:match("_Daun$") or d.Name:match("_Bohlam$") or d.Name:match("_Lentera$") then
 				d.CanCollide = false
 				d.CastShadow = false
-				if d.Name:find("_Bohlam") or d.Name:find("_Lentera") then
+				if d.Name:match("_Bohlam$") or d.Name:match("_Lentera$") then
 					d.Material = Enum.Material.Neon
 					d.Color = Color3.fromHex("#FFD98A")
 				end
-			elseif d.Name:find("_Papan") then
+			elseif d.Name:match("_Papan$") then
 				d.CanCollide = false
 			else
 				d.CanCollide = true
@@ -76,10 +101,21 @@ for _, marker in ipairs(pending:GetChildren()) do
 				if assetName == "NMT_Env_PosTiket" and counts[assetName] == 2 then
 					clone:ScaleTo(0.85)
 				end
-				-- Khusus GerbangFestival jangan halangi jalan: MeshPart arch non-collide, pasang Box collider pilar saja!
+				-- Khusus GerbangFestival: hapus SurfaceAppearance broken & pasang TextureID 71960908462761,
+				-- serta jangan halangi jalan: MeshPart arch non-collide, pasang Box collider pilar saja!
 				if assetName == "NMT_Env_GerbangFestival" then
 					for _, d in ipairs(clone:GetDescendants()) do
-						if d:IsA("BasePart") then d.CanCollide = false end
+						if d:IsA("BasePart") then
+							d.CanCollide = false
+							if d.Name:match("_Papan$") and d:IsA("MeshPart") then
+								for _, ch in ipairs(d:GetChildren()) do
+									if ch:IsA("SurfaceAppearance") then ch:Destroy() end
+								end
+								d.TextureID = "rbxassetid://71960908462761"
+								d.Material = Enum.Material.SmoothPlastic
+								d.Color = Color3.fromRGB(255, 255, 255)
+							end
+						end
 					end
 					for _, sx in ipairs({-11.6, 11.6}) do
 						local col = Instance.new("Part")

@@ -1,0 +1,843 @@
+{
+  "NMT_Env_Panggung": {
+    "asset": "NMT_Env_Panggung",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_Panggung.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_Panggung.fbx",
+    "fbx_bytes": 1275260,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_Panggung.glb",
+    "glb_bytes": 1424480,
+    "total_tris": 3944,
+    "submeshes": [
+      {
+        "name": "NMT_Env_Panggung_Deck",
+        "verts": 200,
+        "faces": 308,
+        "tris": 308,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -21.3,
+          -14.025,
+          0.0
+        ],
+        "bbox_blender_max": [
+          21.3,
+          10.8,
+          4.2559
+        ],
+        "size_blender": [
+          42.6,
+          24.825,
+          4.2559
+        ],
+        "size_roblox": [
+          42.6,
+          4.2559,
+          24.825
+        ]
+      },
+      {
+        "name": "NMT_Env_Panggung_Truss",
+        "verts": 1656,
+        "faces": 2624,
+        "tris": 2624,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -22.4,
+          -10.03,
+          3.1735
+        ],
+        "bbox_blender_max": [
+          22.4,
+          9.8296,
+          25.51
+        ],
+        "size_blender": [
+          44.8,
+          19.8596,
+          22.3365
+        ],
+        "size_roblox": [
+          44.8,
+          22.3365,
+          19.8596
+        ]
+      },
+      {
+        "name": "NMT_Env_Panggung_Bunting",
+        "verts": 156,
+        "faces": 208,
+        "tris": 208,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -19.88,
+          -9.85,
+          1.1089
+        ],
+        "bbox_blender_max": [
+          19.88,
+          -9.0901,
+          19.1246
+        ],
+        "size_blender": [
+          39.76,
+          0.7599,
+          18.0157
+        ],
+        "size_roblox": [
+          39.76,
+          18.0157,
+          0.7599
+        ]
+      },
+      {
+        "name": "NMT_Env_Panggung_Bohlam",
+        "verts": 476,
+        "faces": 780,
+        "tris": 780,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -20.1732,
+          -10.05,
+          3.1235
+        ],
+        "bbox_blender_max": [
+          20.1732,
+          -9.14,
+          25.3265
+        ],
+        "size_blender": [
+          40.3464,
+          0.91,
+          22.203
+        ],
+        "size_roblox": [
+          40.3464,
+          22.203,
+          0.91
+        ]
+      },
+      {
+        "name": "NMT_Env_Panggung_Papan",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -9.9,
+          -9.33,
+          20.65
+        ],
+        "bbox_blender_max": [
+          9.9,
+          -9.03,
+          25.05
+        ],
+        "size_blender": [
+          19.8,
+          0.3,
+          4.4
+        ],
+        "size_roblox": [
+          19.8,
+          4.4,
+          0.3
+        ]
+      },
+      {
+        "name": "NMT_Env_Panggung_Backdrop",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -17.1,
+          7.84,
+          3.9
+        ],
+        "bbox_blender_max": [
+          17.1,
+          8.06,
+          16.7
+        ],
+        "size_blender": [
+          34.2,
+          0.22,
+          12.8
+        ],
+        "size_roblox": [
+          34.2,
+          12.8,
+          0.22
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -22.4,
+      -14.025,
+      0.0
+    ],
+    "bbox_blender_max": [
+      22.4,
+      10.8,
+      25.51
+    ],
+    "size_roblox": [
+      44.8,
+      25.51,
+      24.825
+    ],
+    "total_budget": 6000,
+    "sign_2d": "NMT_Sign_Panggung.png",
+    "backdrop_2d": "NMT_Backdrop_Panggung.png",
+    "yaw_to_face_plaza": 180,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Panggung_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Panggung_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Panggung_3Q.png"
+    ]
+  },
+  "NMT_Env_BangkuPenonton": {
+    "asset": "NMT_Env_BangkuPenonton",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_BangkuPenonton.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_BangkuPenonton.fbx",
+    "fbx_bytes": 117468,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_BangkuPenonton.glb",
+    "glb_bytes": 111808,
+    "total_tris": 264,
+    "submeshes": [
+      {
+        "name": "NMT_Env_BangkuPenonton_Unit",
+        "verts": 176,
+        "faces": 264,
+        "tris": 264,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -5.7,
+          -1.13,
+          -0.0106
+        ],
+        "bbox_blender_max": [
+          5.7,
+          1.13,
+          1.72
+        ],
+        "size_blender": [
+          11.4,
+          2.26,
+          1.7306
+        ],
+        "size_roblox": [
+          11.4,
+          1.7306,
+          2.26
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -5.7,
+      -1.13,
+      -0.0106
+    ],
+    "bbox_blender_max": [
+      5.7,
+      1.13,
+      1.72
+    ],
+    "size_roblox": [
+      11.4,
+      1.7306,
+      2.26
+    ],
+    "total_budget": 400,
+    "rows_x_cols": "5x2=10 units, 8-stud center aisle",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_BangkuPenonton_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_BangkuPenonton_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_BangkuPenonton_3Q.png"
+    ]
+  },
+  "NMT_Env_Bianglala_Base": {
+    "asset": "NMT_Env_Bianglala_Base",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_Bianglala_Base.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_Bianglala_Base.fbx",
+    "fbx_bytes": 495612,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_Bianglala_Base.glb",
+    "glb_bytes": 534676,
+    "total_tris": 1344,
+    "submeshes": [
+      {
+        "name": "NMT_Env_Bianglala_Base_Platform",
+        "verts": 728,
+        "faces": 1092,
+        "tris": 1092,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -25.25,
+          -15.7,
+          0.0
+        ],
+        "bbox_blender_max": [
+          25.25,
+          13.25,
+          11.65
+        ],
+        "size_blender": [
+          50.5,
+          28.95,
+          11.65
+        ],
+        "size_roblox": [
+          50.5,
+          11.65,
+          28.95
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Base_Bohlam",
+        "verts": 152,
+        "faces": 240,
+        "tris": 240,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -7.0242,
+          -13.04,
+          7.4739
+        ],
+        "bbox_blender_max": [
+          7.0252,
+          -12.09,
+          12.1543
+        ],
+        "size_blender": [
+          14.0494,
+          0.95,
+          4.6804
+        ],
+        "size_roblox": [
+          14.0494,
+          4.6804,
+          0.95
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Base_Papan",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -6.9,
+          -12.85,
+          7.725
+        ],
+        "bbox_blender_max": [
+          6.9,
+          -12.63,
+          11.175
+        ],
+        "size_blender": [
+          13.8,
+          0.22,
+          3.45
+        ],
+        "size_roblox": [
+          13.8,
+          3.45,
+          0.22
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -25.25,
+      -15.7,
+      0.0
+    ],
+    "bbox_blender_max": [
+      25.25,
+      13.25,
+      12.1543
+    ],
+    "size_roblox": [
+      50.5,
+      12.1543,
+      28.95
+    ],
+    "total_budget": 2000,
+    "sign_2d": "NMT_Sign_Bianglala.png",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Base_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Base_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Base_3Q.png"
+    ]
+  },
+  "NMT_Env_Bianglala_AFrame": {
+    "asset": "NMT_Env_Bianglala_AFrame",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_Bianglala_AFrame.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_Bianglala_AFrame.fbx",
+    "fbx_bytes": 437436,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_Bianglala_AFrame.glb",
+    "glb_bytes": 437380,
+    "total_tris": 448,
+    "submeshes": [
+      {
+        "name": "NMT_Env_Bianglala_AFrame_Rangka",
+        "verts": 280,
+        "faces": 448,
+        "tris": 448,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -15.8,
+          -6.4,
+          0.0
+        ],
+        "bbox_blender_max": [
+          15.8,
+          6.4,
+          33.55
+        ],
+        "size_blender": [
+          31.6,
+          12.8,
+          33.55
+        ],
+        "size_roblox": [
+          31.6,
+          33.55,
+          12.8
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -15.8,
+      -6.4,
+      0.0
+    ],
+    "bbox_blender_max": [
+      15.8,
+      6.4,
+      33.55
+    ],
+    "size_roblox": [
+      31.6,
+      33.55,
+      12.8
+    ],
+    "total_budget": 1800,
+    "hub_pivot_blender": [
+      0.0,
+      0.0,
+      31.5
+    ],
+    "hub_pivot_roblox": [
+      0.0,
+      31.5,
+      0.0
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_AFrame_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_AFrame_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_AFrame_3Q.png"
+    ]
+  },
+  "NMT_Env_Bianglala_Wheel": {
+    "asset": "NMT_Env_Bianglala_Wheel",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_Bianglala_Wheel.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_Bianglala_Wheel.fbx",
+    "fbx_bytes": 680828,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_Bianglala_Wheel.glb",
+    "glb_bytes": 801996,
+    "total_tris": 4000,
+    "submeshes": [
+      {
+        "name": "NMT_Env_Bianglala_Wheel_Rim",
+        "verts": 1556,
+        "faces": 2340,
+        "tris": 2340,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -23.5073,
+          -5.7,
+          -23.5074
+        ],
+        "bbox_blender_max": [
+          23.5073,
+          5.7,
+          23.5074
+        ],
+        "size_blender": [
+          47.0146,
+          11.4,
+          47.0148
+        ],
+        "size_roblox": [
+          47.0146,
+          47.0148,
+          11.4
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Wheel_Hub",
+        "verts": 120,
+        "faces": 220,
+        "tris": 220,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -4.2,
+          -3.425,
+          -4.2
+        ],
+        "bbox_blender_max": [
+          4.2,
+          3.425,
+          4.2
+        ],
+        "size_blender": [
+          8.4,
+          6.85,
+          8.4
+        ],
+        "size_roblox": [
+          8.4,
+          8.4,
+          6.85
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Wheel_LED_Magenta",
+        "verts": 160,
+        "faces": 240,
+        "tris": 240,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -23.7885,
+          -3.19,
+          -23.7885
+        ],
+        "bbox_blender_max": [
+          23.7885,
+          3.19,
+          23.7885
+        ],
+        "size_blender": [
+          47.577,
+          6.38,
+          47.577
+        ],
+        "size_roblox": [
+          47.577,
+          47.577,
+          6.38
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Wheel_LED_Cyan",
+        "verts": 160,
+        "faces": 240,
+        "tris": 240,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -22.9722,
+          -3.19,
+          -22.9722
+        ],
+        "bbox_blender_max": [
+          22.9722,
+          3.19,
+          22.9722
+        ],
+        "size_blender": [
+          45.9444,
+          6.38,
+          45.9444
+        ],
+        "size_roblox": [
+          45.9444,
+          45.9444,
+          6.38
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Wheel_LED_Gold",
+        "verts": 160,
+        "faces": 240,
+        "tris": 240,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -20.5904,
+          -3.19,
+          -20.5904
+        ],
+        "bbox_blender_max": [
+          20.5904,
+          3.19,
+          20.5904
+        ],
+        "size_blender": [
+          41.1808,
+          6.38,
+          41.1808
+        ],
+        "size_roblox": [
+          41.1808,
+          41.1808,
+          6.38
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Wheel_LED_Biru",
+        "verts": 160,
+        "faces": 240,
+        "tris": 240,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -20.5904,
+          -3.19,
+          -20.5904
+        ],
+        "bbox_blender_max": [
+          20.5904,
+          3.19,
+          20.5904
+        ],
+        "size_blender": [
+          41.1808,
+          6.38,
+          41.1808
+        ],
+        "size_roblox": [
+          41.1808,
+          41.1808,
+          6.38
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Wheel_LED_Hijau",
+        "verts": 160,
+        "faces": 240,
+        "tris": 240,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -22.9722,
+          -3.19,
+          -22.9722
+        ],
+        "bbox_blender_max": [
+          22.9722,
+          3.19,
+          22.9722
+        ],
+        "size_blender": [
+          45.9444,
+          6.38,
+          45.9444
+        ],
+        "size_roblox": [
+          45.9444,
+          45.9444,
+          6.38
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Wheel_LED_Oranye",
+        "verts": 160,
+        "faces": 240,
+        "tris": 240,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -23.7885,
+          -3.19,
+          -23.7885
+        ],
+        "bbox_blender_max": [
+          23.7885,
+          3.19,
+          23.7885
+        ],
+        "size_blender": [
+          47.577,
+          6.38,
+          47.577
+        ],
+        "size_roblox": [
+          47.577,
+          47.577,
+          6.38
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -23.7885,
+      -5.7,
+      -23.7885
+    ],
+    "bbox_blender_max": [
+      23.7885,
+      5.7,
+      23.7885
+    ],
+    "size_roblox": [
+      47.577,
+      47.577,
+      11.4
+    ],
+    "total_budget": 4500,
+    "pivot_meaning": "EXACT rotation HubPivot (0,0,0) - rotate around Roblox Z axis!",
+    "gondola_count": 12,
+    "gondola_attach_r": 21.6,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Wheel_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Wheel_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Wheel_3Q.png"
+    ]
+  },
+  "NMT_Env_Bianglala_Gondola": {
+    "asset": "NMT_Env_Bianglala_Gondola",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_Bianglala_Gondola.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_Bianglala_Gondola.fbx",
+    "fbx_bytes": 136476,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_Bianglala_Gondola.glb",
+    "glb_bytes": 122372,
+    "total_tris": 176,
+    "submeshes": [
+      {
+        "name": "NMT_Env_Bianglala_Gondola_Frame",
+        "verts": 92,
+        "faces": 140,
+        "tris": 140,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -1.42,
+          -1.1,
+          -3.41
+        ],
+        "bbox_blender_max": [
+          1.42,
+          1.1,
+          0.28
+        ],
+        "size_blender": [
+          2.84,
+          2.2,
+          3.69
+        ],
+        "size_roblox": [
+          2.84,
+          3.69,
+          2.2
+        ]
+      },
+      {
+        "name": "NMT_Env_Bianglala_Gondola_Shell",
+        "verts": 24,
+        "faces": 36,
+        "tris": 36,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -1.75,
+          -1.45,
+          -4.15
+        ],
+        "bbox_blender_max": [
+          1.75,
+          1.45,
+          -1.0
+        ],
+        "size_blender": [
+          3.5,
+          2.9,
+          3.15
+        ],
+        "size_roblox": [
+          3.5,
+          3.15,
+          2.9
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -1.75,
+      -1.45,
+      -4.15
+    ],
+    "bbox_blender_max": [
+      1.75,
+      1.45,
+      0.28
+    ],
+    "size_roblox": [
+      3.5,
+      4.43,
+      2.9
+    ],
+    "total_budget": 250,
+    "pivot_meaning": "EXACT top hanger pin (0,0,0) - hangs down Z=0..-4.15",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Gondola_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Gondola_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_Bianglala_Gondola_3Q.png"
+    ]
+  }
+}

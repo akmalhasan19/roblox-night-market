@@ -76,3 +76,73 @@ Sesi 31 — Gelombang 4B-2: Master Plaza Festival (`Night Market Tycoon`, `place
 - **8 Aset Blender 4B-2 (`PENDING_UPLOAD`):** `GerbangFestival` `3.420`, `PosTiket` `572`, `PapanMenu` `144`, `PagarKeliling` `360`/seg, `PohonTengahBesar` `2.622`, `BangkuMelingkar` `132`/unit, `MejaMakan` `248`/unit, `TiangLampuTaman` `196`/unit (`0/0/0` loose/nm/bnd, `assets/blender/exports/Wave4B2_Install.luau` siap pasang `95` anchor).
 - **Lighting & Verifikasi:** Cozy Festival Malam `ClockTime=20.5`, `12` tali lampu radial, `10` `PointLight` (`Shadows=0`, `audit_lights: NONE`), **`138/138 PASS (92.303s)`**, `PoolSelfTest=true`, `TOTAL_PROMPTS=204` (`0` dup/overlap), `DataService.IsLoaded before=false after=false`, `OLD_ATLAS_TEX_HITS=0`, `VISIBLE_HUD_WIDGET_OVERLAPS=0`, `ClientErrors=0`.
 - **Bukti:** 7 file di `assets/studio_checks/sesi-31/`. **Backlog Terkunci:** Cutscene Tutorial NPC Mentor (`TutorialFlow.startBoothIntro`).
+
+
+## Blok Ringkasan Sesi 32 — siap salin ke rangkuman-conversation.md
+
+Sesi 32 — Gelombang 4B-3 (`Night Market Tycoon`, `placeId: 110209085425031`, studio `1e2933c9-53e6-46ed-b3d2-a33852034f93`, akun `JRCRunning12`), 30 Des 2026. Baseline cloud **v189 → checkpoint v191 → final v194** (`Saved to Roblox`, `TeamCreate`, mode **Edit**).
+
+- **Pipeline MCP Upload Permanen (terkunci di `AGENTS.md`):** `open_cloud_invoke` `contentType: "model/fbx"` → tunggu `Approved` → `insert_asset` → normalisasi Luau (`scale=1`, `WorldPivot`/`HubPivot`/`HangerPin`, `Anchored=true`, suffix presisi) → catat `isPackage: true` & verifikasi ulang pasca `save_place`. **`0 PENDING_UPLOAD`.**
+- **Audit & Fix `Wave4B2` (`95` clone, `pkgLinks=95`, `35.722` tri):** `SignagePreview4B2` terhapus; **`GerbangFestival_Papan`** diperbaiki (`SurfaceAppearance` `AlphaMode.Overlay` dihapus → `TextureID=71960908462761`, tajam depan & belakang); **`PosTiket_01/02`** diputar `+180°` menghadap jalan `+Z`; `PapanMenu` tajam (`80261108808285`).
+- **6 Aset 3D `4B-3` (`Approved`, `0/0/0` loose/nm/bnd, total live `14.488` tri):** `NMT_Env_Panggung` (`80999595477016`, `3.944`), `NMT_Env_BangkuPenonton` (`120580544717237`, `264×10`), `NMT_Env_Bianglala_Base` (`100684800720111`, `1.344`), `NMT_Env_Bianglala_AFrame` (`79535672394058`, `448`), `NMT_Env_Bianglala_Wheel` (`110388443436038`, `4.000`, puncak `Y=56.37`), `NMT_Env_Bianglala_Gondola` (`75648552302815`, `176×12`, 6 warna vivid tanpa wash `TextureID=""`).
+- **3 Grafis 2D (`upload_image`, `LightInfluence=0`):** `PANGGUNG` `95669291039293`, backdrop `71053638460637`, `BIANGLALA` `105891944766571`.
+- **Client FX (`StarterPlayerScripts/AttractionFXController`):** Bianglala berputar `0.14 rad/dtk`, 12 gondola tegak (`maxTiltErr=0`, `pinR=21.60`, `pinAngInWheel=0.000`, `wheelDelta_2_5s=0.3503`), 4 `Beam` sorot (`spotBeamDelta_2_5s=5.214`, 0 `SpotLight`), 4 `FireworkAnchors` (`6–10` dtk normal / `2.4–3.8` dtk hook Festival `NMT_StreetGoalState=="Celebrating"`), patuh `ReducedFlash`, lazy re-bind aman `StreamingEnabled`.
+- **Performa & Verifikasi:** `PointLight WS 10→13` (`+3 Shadows=false`, `SpotLight=0`, `SurfaceLight=0`, `ParticleEmitter=4`, `Beam=4`), tri gabungan `12 plot (231.332) + 4B-2 (35.722) + 4B-3 (14.488) = 281.542` (`+4B-1 live 28.400 = 309.942`). `RunUnitTest` terisolasi **`138/138 PASS (91.862s)`**, `PoolSelfTest=true`, `TOTAL_PROMPTS=204` (`0` dup/overlap), `DataService.IsLoaded before=false after=false`, `OLD_ATLAS_TEX_HITS=0`, `StreetGoal minXZClearance=17.46`, Galaxy A16 & iPhone 17 Pro `0` HUD overlap, `ClientErrors=0`. `8` screenshot di `assets/studio_checks/sesi-32/`.
+- **Lanjut Sesi 33 — Gelombang 4B-4 (`topY=1.08`):** `Pad_KomediPutar` `(98,1.04,-142)` `48×48` Cylinder, `Pad_KoraKora` `(100,1.04,-84)` `38×50`, `Pad_BomBomCar` `(82,1.04,-28)` `56×38`, `Pad_TendaPermainan` `(52,1.04,-118)` `38×76`.
+
+
+## Blok Ringkasan Sesi 33 — siap salin ke rangkuman-conversation.md
+
+Sesi 33 — Re-Layout Padat ("Gambar 2"), 12 Kanopi Lapak, Bangku Sittable & Skala Interaktif Panggung/Bianglala (`Night Market Tycoon`, `placeId: 110209085425031`, studio `1e2933c9-53e6-46ed-b3d2-a33852034f93`, akun `JRCRunning12`), 30 Des 2026. Baseline cloud **v194 → final v199** (`Saved to Roblox`, `TeamCreate`, mode **Edit**).
+
+- **Re-Layout Padat:** plaza `288×264` → **`208×252`** (`-31%`), `12` plot mengapit kiri-kanan (`X=±25`, `Z=-24..-154`, koridor bersih **`23,0–24,2` stud**), `PohonTengahBesar` + `BangkuMelingkar` → pocket nook **`(-66, 1.00, -214)`**, `MejaMakan×6` → `(-60/-78, -26/-44/-62)`, `PohonPasar×12` di `X=±39.5`, `StreetGoal` → `(-36/-26, -180)` (`dPlot6=11.60`).
+- **Tekstur & Signage Baru:** `NMT_PavingBataHangat` (`tile=7.5`, bata kecil/matte `#c2b8ae`, `77736863460595/82704574223682/132260192728983`), `NMT_RumputMalam` (`tile=14`, `121397561022540/95584307927459/117807002466766`), 3 stripe kanopi (`113380903866646/72511961738810/112283253039755`), 3 marquee `Fredoka-Bold` (`SATE MALAM=135247892420762`, `WOK API MALAM=104801528028781`, `KEDAI BOBA=109973375740572`).
+- **7 Aset 3D (`Approved`, `0 PENDING_UPLOAD`, `0/0/0`):** `KanopiLapak` `115907634503022` (`660×12`), `SemakOrganik` `107418231459579` (`222×16`), `Panggung` `111392619435562` (`2.908`, dek `52×28`, headroom `24`, tangga `12`+`8`), `Bianglala_Base` `101560841015663` (`788`, deck `6.23`), `Bianglala_AFrame` `126930496805020` (`400`, `HubY=47.28`), `Bianglala_Wheel` `94309797386110` (`3.856`, `Ø70.4`, peak `Y=83.30`, `gapToPanggung=3.00`), `Bianglala_Gondola` `86554619424268` (`288×12`, inner `7.2×6.0×6.8`, `HangerPin` `PrimaryPart`, `floorTop=6.230`).
+- **Bangku, FX & Verifikasi:** **`68` `Seat` aktif** (`12+24+32`; `48` gondola `Disabled=true` menunggu boarding sinkron Sesi 34), lampu tali criss-cross (`252` kabel, `181` bohlam, `26` tiang), `PointLight=13` (`Shadows=0`), **`138/138 PASS (92s)`**, `PoolSelfTest=true`, `TOTAL_PROMPTS=204`, `IsLoaded before=false after=false`, `OLD_ATLAS=0`, `SIT_TEST` `3/3` PASS, `STAGE_WALK_UP_TEST` `jumps=0`, `wheelDelta=0.3504 rad (maxTilt=0)`, Galaxy A16 & iPhone 17 Pro `0` overlap, `ClientErrors=0`, total **`317.206` tri**. `8` bukti di `assets/studio_checks/sesi-33/`.
+- **Lanjut Sesi 34 (`topY=1.08`):** `Pad_KomediPutar` `(72,1.04,-148)` `44×44` Cyl, `Pad_KoraKora` `(72,1.04,-92)` `36×48`, `Pad_BomBomCar` `(72,1.04,-38)` `44×34`, `Pad_TendaPermainan` `(-72,1.04,-110)` `36×72` + skrip naik Bianglala/Panggung (`StagePerformSpots`, `StageControlAnchor`, `BoardingPromptAnchor`).
+
+
+## Blok Ringkasan Sesi 33.5 — siap salin ke rangkuman-conversation.md
+
+Sesi 33.5 — Revisi Layout Berbelok & Tata Acak Alami (`Night Market Tycoon`, `placeId: 110209085425031`, studio `1e2933c9-53e6-46ed-b3d2-a33852034f93`, akun `JRCRunning12`), 30 Des 2026. Baseline cloud **v199 → final v202** (`Saved to Roblox`, `TeamCreate`, mode **Edit**).
+
+- **2 Belokan Strategis (`roblox-map`, plaza `208×252 → 208×268`):**
+  - **Belokan Kiri pasca `Plot_03` (`Z=[-106..-88]`, `18.0` stud plot / `17.8` stud atap, center `-97`)** → langsung membuka pandangan ke `Pad_TendaPermainan` & `PohonTengahBesar` (`(-66, 1.00, -230)`).
+  - **Belokan Kanan pasca `Plot_11` (`Z=[-158..-140]`, `18.0` stud plot / `17.8` stud atap, center `-149`)** → langsung membuka pandangan ke `Pad_KomediPutar`, terhubung koridor luar kanan `14.1` stud ke `Pad_KoraKora` & `Pad_BomBomCar`.
+  - `12` plot + `12` `KanopiLapak` sinkron `maxXZDrift=0.0000` (Kiri `Plot_01..03`: `-24,-50,-76`; `Plot_04..06`: `-118,-144,-170`; Kanan `Plot_07..11`: `-24,-50,-76,-102,-128`; `Plot_12`: `-170`; Reserve `Plot_13..16`: `-294`). Zona utara (`Panggung`, `BangkuPenonton`, `Bianglala`, `FireworkAnchors`, `PohonTengah`, `Ruko`, `Pagar`, `StreetGoal`) digeser `ΔZ=-16`. **`4` pad `4B-4` tetap (`topY=1.08`).**
+- **Dressing, Signage & Bug Fix:** typo `CookingService:4558` (`Kanopi_%02d`) diperbaiki (marquee `Plot_01` → `KEDAI BOBA` live); warna placeholder NPC `CustomerService` diredam (`Body 118,108,98`, `Head 168,152,134`) hapus silau putih di gerbang; `2` papan arah kayu (`roblox-ui`, `Fredoka-Bold`, `LightInfluence=0`, `TurnLeft=125532632987564`, `TurnRight=106251366845185`); lampu tali cabang + `1 PointLight` (`PL_TurnLeft`, total **`14`**, `Shadows=0`).
+- **Tata Acak Alami (`Seed=3352026`):** `MejaMakan` `6→8` (`minDist=22.73`, `76` `Seat` aktif / `48` gondola `Disabled=true`), `BangkuPenonton` jitter lembut, `PohonPasar` `12→22` (`16` dalam + `6` luar pagar, `warns=0`), `SemakOrganik` `16→34`, `PagarKeliling` `57→59`.
+- **Verifikasi:** **`138/138 PASS`** (`0` asersi test diubah), `PoolSelfTest=true`, `TOTAL_PROMPTS=204 (72/72/60, dupKeys=0)`, `IsLoaded before=false after=false`, `ClientErrors=0`, `LEFT_TURN` & `RIGHT_TURN_LOOP` R15 PASS, **`SIT_TEST` 4/4 PASS**, HUD `856×426` & kalkulasi Galaxy A16/iPhone 17 Pro `0` overlap, total **`339.070` tri** (`+6,9%`). `7` file bukti di `assets/studio_checks/sesi-33-5/`.
+- **Acuan Sesi 34 (`topY=1.08`):** `Pad_KomediPutar (72,-148) 44×44`, `Pad_KoraKora (72,-92) 36×48`, `Pad_BomBomCar (72,-38) 44×34`, `Pad_TendaPermainan (-72,-110) 36×72`, `StreetGoal (-36/-26,-196)`, `Panggung (0,1.08,-230)`, `Bianglala_Wheel (69,47.28,-234)`.
+
+
+## Blok Ringkasan Sesi 33.6 — siap salin ke rangkuman-conversation.md
+
+Sesi 33.6 — Lapak Bazar Berbentuk L di Sudut Barat-Daya (SW) + Area Duduk di Depannya (`Night Market Tycoon`, `placeId: 110209085425031`, studio `1e2933c9-53e6-46ed-b3d2-a33852034f93`, akun `JRCRunning12`), 30 Des 2026. Baseline cloud **v202 → final v205** (`Saved to Roblox`, `TeamCreate`, mode **Edit**).
+
+- **Aset 3D & 2D (`0 PENDING_UPLOAD`, `0/0/0` manifold):**
+  - `NMT_Env_LapakBazar` (`99608023743457`, `isPackage: true`, **`1.188` tri**, `14.2×11.73×10.16`, `_Kaca` transparan `0.62`, `VendorCounterAnchor`).
+  - `NMT_Env_PlanterBox` (`74261660518717`, `isPackage: true`, **`210` tri**, `8.28×2.90×2.28`).
+  - 2 stripe baru (`Oranye=74962500650240`, `Hijau=89761602689049`), `SemakOrganik_Daun_Muted` (`89367943903894`, `34` semak), 5 marquee `Fredoka-Bold` `LightInfluence=0` (`MARTABAK MANIS=79282613898290`, `KERAK TELOR=82432593986666`, `BAKSO MALAM=121728889157506`, `WEDANG RONDE=135734381200502`, `ES TELER=109165267744374`).
+- **Layout `L` & Duduk (`Workspace.Environment.LapakBazarSW`, non-plot pemain):**
+  - Lengan Barat (`+X`, `yaw -90°`): `W1 MARTABAK MANIS (-90.40,1,-28.00)`, `W2 KERAK TELOR (-90.40,1,-43.20)`, `W3 BAKSO MALAM (-90.40,1,-58.40)` (`8.28` stud ke `Pad_TendaPermainan`).
+  - Lengan Selatan (`-Z`, `yaw 0°`): `S1 WEDANG RONDE (-75.50,1,-13.75)`, `S2 ES TELER (-60.30,1,-13.75)` (`20.2` stud ke `Plot_01`).
+  - `3` planter belakang `Plot_01..03` (`X=-34.6, Z=-29.5/-49.0/-76.0`).
+  - `5` `MejaMakan` aktif di depan lapak `L` (`01,02,03,04` + baru `09`), **`Seat = 80 / 48`** (`overlaps=[]`, `mejaToStall min=9.55`).
+  - Lampu tali tinggi (`38` kabel, `42` bohlam, `8` riser `Y=13.5..14.3`), **`PointLight = 17` (`Shadows=0`)**.
+- **Audit `FAIL` `plaza_plan_s335.png`:** semua cek fisik PASS; `FAIL` berasal dari `P11` (jalan `680` stud luar pagar) & `P16` (bounds `-272` vs `-268`), dan garis `Z≈-170` adalah bug clipping `plan.py:153` pada panel `ELEVATION` (bukan part di `Workspace`; hilang di `plaza_plan_s336.png`).
+- **Verifikasi:** **`138/138 PASS`** (`timeout=21`, `92s`, `0` asersi diubah), `PoolSelfTest=true`, `TOTAL_PROMPTS=204 (72/72/60, dupKeys=0)`, `maxXZDrift=0`, `IsLoaded before=false after=false`, `OLD_ATLAS=0`, `ClientErrors=0`, `SW_L_COURT_WALK_TEST ok=true`, `SIT_TEST 3/3 PASS`, tri **`339.070 → 345.888` mesh** (`+6.818` / `+2,0%`). `7` file bukti di `assets/studio_checks/sesi-33-6/`.
+- **Siap Sesi 34 (`4B-4`):** `Komedi Putar`, `Kora-Kora`, `BOM-BOM CAR`, `3 Tenda Permainan` + interaksi `Bianglala` & `Panggung`.
+
+## Blok Ringkasan Sesi 33.7 — Compact Active Booth Shell & Narrow Main Street (selesai, cloud v211)
+
+Sesi 33.7 — `Night Market Tycoon` (`placeId: 110209085425031`, studio saat ini `e4f689ae-b826-4010-80bd-8572c4a77604`, akun `JRCRunning12`), 30 Des 2026. Cloud **v205 → v211** (`Saved to Roblox`, `TeamCreate`, mode **Edit**). Desain disetujui di `docs/superpowers/specs/2026-12-30-sesi337-compact-booth-design.md`.
+
+- **Aset & upload MCP:** `NMT_Env_LapakAktif_Shell` (`Asset ID 93442780250042`, `Approved`, `isPackage: true`) dari FBX via `open_cloud_invoke` `model/fbx`; **`660 tri`**, bbox Roblox **`16,5×12,0×12,5`**, pivot `(0,0,0)`, `loose/non-manifold/boundary=0`, tanpa atlas lama. Template final `ServerStorage.AssetTemplates.Environment.NMT_Env_LapakAktif_Shell`.
+- **Layout:** plot kiri `X=-14`, kanan `X=+14`; shell kiri `X=-14,05`, kanan `+14,05`, `Y=1,35`, 12 shell + 12 marquee sinkron **`maxXZDrift=0`**. Bibir counter kiri↔kanan **`16` stud**, celah dek **`12` stud**. Spawn `(-14, 1.4, -24)`; counter plot 01 `(-9.5, 2.85, -21)`.
+- **Orientasi & prompt:** semua non-counter station `dot=1` ke `WorkCenter` (mesh minimum `0,989`), hanya `Counter Serah` menghadap keluar. `TOTAL_PROMPTS=204` (`72 sate / 72 wok / 60 boba`), `dupKeys=0`, overlap hitbox `0`; trash wok dipindah ke `BACK_RIGHT` sehingga `minIntra 2,183→3,60`. Queue hanya slot 1 ke koridor; slot 2–6 tetap di dek sendiri (`CUSTOMER_MAX_QUEUE=3`, total slot tetap 6/plot).
+- **Verifikasi otomatis:** isolated `RunUnitTest(nil,21)` **`138/138 PASS`**, `PoolSelfTest=true`, `DataService.IsLoaded=false`, `ClientErrors=0`. Edit final: `Bootstrap.Disabled=false`, `UnitTestRunner.Disabled=true`, runtime booth/NPC/street-goal `0`, `nonAnc=0`, `OLD_ATLAS=0`, `shellBadCollision=0`, `namedPending=0`.
+- **Performa & preservasi:** `PointLight=17`, `Shadows=0`, `SpotLight=0`, `SurfaceLight=0`; `Seat=80 active / 48 gondola disabled`; `TOTAL_TRIS=345.888` mesh, delta `0` karena shell lama dan baru sama-sama `660 tri` (bukan recount seluruh scene independen).
+- **Playtest R15:** jalan utama sampai `Z=-179,58`; masuk + prompt ketiga booth dan cooking sequence sate/wok/boba lulus; `LEFT_TURN`, `RIGHT_TURN`, dan rute `SW_L_COURT` lulus dengan waypoint memutar (jalur langsung courtyard terhalang meja). Evidence 3 R15 berupa proxy body-collision `overlap=0`; **pathfinding penuh tiga avatar belum diselesaikan**.
+- **Bukti visual:** 7 JPEG valid `(1284×726)` di `assets/studio_checks/sesi-33-7/`: entrance, aerial, 3 interior booth, FPV Mode Masak, dan perbandingan skala. Bukti FPV memakai kamera eksplisit `(-14,5.5,-24)` dengan HUD `Mode: Masak`, bukan kamera pemain penuh. Warning TexturePack/DNS dari asset/network tetap ada. Backup v205 dikonfirmasi pengguna tetapi tidak diverifikasi di filesystem.
+- **Dokumentasi:** `guide/BOOTH_LAYOUT_STANDARD.md`, `guide/LOG.md`, `hasil-agent.md`, dan `rangkuman-conversation.md` diperbarui. Tidak ada commit git untuk S33.7.

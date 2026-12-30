@@ -1,0 +1,33 @@
+{
+  "place": "Night Market Tycoon",
+  "placeId": 110209085425031,
+  "creatorUserId": 164191905,
+  "targetFolder": "ServerStorage.AssetTemplates.Environment",
+  "uploadedAt": "2026-12-30",
+  "pipeline": "open_cloud_invoke model/fbx + insert_asset + Luau normalize",
+  "textures": {
+    "NMT_PavingBataS33_color": "rbxassetid://77736863460595",
+    "NMT_PavingBataS33_normal": "rbxassetid://82704574223682",
+    "NMT_PavingBataS33_roughness": "rbxassetid://132260192728983",
+    "NMT_RumputS33_color": "rbxassetid://121397561022540",
+    "NMT_RumputS33_normal": "rbxassetid://95584307927459",
+    "NMT_RumputS33_roughness": "rbxassetid://117807002466766",
+    "NMT_Kanopi_Stripe_Merah": "rbxassetid://113380903866646",
+    "NMT_Kanopi_Stripe_Kuning": "rbxassetid://72511961738810",
+    "NMT_Kanopi_Stripe_Biru": "rbxassetid://112283253039755"
+  },
+  "signageImageIds": {
+    "NMT_Sign_SateMalam": "rbxassetid://135247892420762",
+    "NMT_Sign_WokApiMalam": "rbxassetid://104801528028781",
+    "NMT_Sign_KedaiBoba": "rbxassetid://109973375740572"
+  },
+  "models": {
+    "NMT_Env_KanopiLapak": { "modelId": 115907634503022, "status": "Approved", "tris": 660, "isPackage": true },
+    "NMT_Env_SemakOrganik": { "modelId": 107418231459579, "status": "Approved", "tris": 222, "isPackage": true },
+    "NMT_Env_Panggung": { "modelId": 111392619435562, "status": "Approved", "tris": 2908, "isPackage": true },
+    "NMT_Env_Bianglala_Base": { "modelId": 101560841015663, "status": "Approved", "tris": 788, "isPackage": true },
+    "NMT_Env_Bianglala_AFrame": { "modelId": 126930496805020, "status": "Approved", "tris": 400, "isPackage": true },
+    "NMT_Env_Bianglala_Wheel": { "modelId": 94309797386110, "status": "Approved", "tris": 3856, "isPackage": true },
+    "NMT_Env_Bianglala_Gondola": { "modelId": 86554619424268, "status": "Approved", "tris": 288, "isPackage": true }
+  }
+}

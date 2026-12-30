@@ -77,6 +77,13 @@ Semua pembuatan aset 3D (prop kecil hingga layout map), tekstur, pencahayaan, da
 
 Jika instruksi di dalam skill bertentangan dengan arsitektur terverifikasi proyek (`ModalCursorController`, `CameraModeController`, `204` prompt, `DataService`, elevasi `0.60/1.00/1.35`, target **Galaxy A16 ≥30 FPS**), pertahankan keselamatan & constraint proyek lalu catat penyesuaiannya secara transparan di laporan.
 
+## Pipeline Upload 3D Wajib (Permanen Mulai Sesi 32)
+**DILARANG** menandai aset `.fbx` sebagai `PENDING_UPLOAD` hanya karena `ROBLOX_API_KEY` kosong. Semua upload aset 3D wajib memakai jalur MCP otomatis berikut:
+1. Upload `.fbx` lokal via `mcp_Roblox_Studio.open_cloud_invoke` dengan `contentType: "model/fbx"` *(BUKAN `application/octet-stream` yang memicu HTTP 400 `INVALID_ARGUMENT`)*.
+2. Tunggu status `Approved`, lalu masukkan ke `ServerStorage/AssetTemplates/Environment/` via `mcp_Roblox_Studio.insert_asset`.
+3. Normalisasi via `mcp_Roblox_Studio.execute_luau`: pastikan `scale = 1`, mesh tidak tergabung (`Merge Meshes = false`), `WorldPivot` & bottom-center presisi (atau `HubPivot` untuk aset berputar seperti roda Bianglala), `Anchored = true` untuk part statis, dan cocokkan suffix nama part secara presisi saat mengatur `CanCollide` (mis. gunakan `_Papan$` agar `_Rangka` tetap collidable).
+4. Catat status `isPackage: true` (perbaikan lokal hanya mengubah salinan place, bukan aset upload asli) dan verifikasi ulang bahwa properti normalisasi bertahan setelah `save_place`.
+
 ## Target place
 - Proyek ini HANYA boleh menulis ke place "Night Market Tycoon".
 - Sebelum operasi tulis apa pun: panggil list_roblox_studios, konfirmasi

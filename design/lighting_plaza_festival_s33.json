@@ -1,0 +1,54 @@
+{
+  "name": "NightMarket_DenseCorridorMalam_S33",
+  "style": "Realistic",
+  "prioritize": false,
+  "default_look": "corridor_festival_night",
+  "tween": 1.2,
+  "install_runtime": false,
+  "looks": {
+    "corridor_festival_night": {
+      "Lighting": {
+        "ClockTime": 20.5,
+        "Brightness": 1.20,
+        "Ambient": [84, 70, 58],
+        "OutdoorAmbient": [112, 102, 122],
+        "ColorShift_Top": [26, 22, 38],
+        "ColorShift_Bottom": [20, 14, 10],
+        "EnvironmentDiffuseScale": 0.65,
+        "EnvironmentSpecularScale": 0.30,
+        "GlobalShadows": true,
+        "ShadowSoftness": 0.40,
+        "ExposureCompensation": 0.38
+      },
+      "Atmosphere": {
+        "Density": 0.20,
+        "Offset": 0.14,
+        "Color": [54, 60, 92],
+        "Decay": [74, 58, 48],
+        "Glare": 0.06,
+        "Haze": 0.55
+      },
+      "Sky": {
+        "StarCount": 2600,
+        "CelestialBodiesShown": true,
+        "MoonAngularSize": 11
+      },
+      "ColorCorrection": {
+        "Brightness": 0.02,
+        "Contrast": 0.09,
+        "Saturation": 0.12,
+        "TintColor": [255, 245, 230]
+      },
+      "Bloom": {
+        "Intensity": 0.26,
+        "Size": 15,
+        "Threshold": 1.45
+      }
+    }
+  },
+  "practicals": [],
+  "flashlight": false,
+  "flicker": [],
+  "zones": false,
+  "calibration": false
+}

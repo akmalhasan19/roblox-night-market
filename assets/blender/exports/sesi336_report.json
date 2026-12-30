@@ -1,0 +1,369 @@
+{
+  "NMT_Env_LapakBazar": {
+    "asset": "NMT_Env_LapakBazar",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_LapakBazar.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_LapakBazar.fbx",
+    "fbx_bytes": 455692,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_LapakBazar.glb",
+    "glb_bytes": 465388,
+    "total_tris": 1188,
+    "submeshes": [
+      {
+        "name": "NMT_Env_LapakBazar_Rangka",
+        "verts": 288,
+        "faces": 440,
+        "tris": 440,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -6.9,
+          -4.9786,
+          0.0
+        ],
+        "bbox_blender_max": [
+          6.9,
+          4.6786,
+          11.73
+        ],
+        "size_blender": [
+          13.8,
+          9.6572,
+          11.73
+        ],
+        "size_roblox": [
+          13.8,
+          11.73,
+          9.6572
+        ]
+      },
+      {
+        "name": "NMT_Env_LapakBazar_Props",
+        "verts": 234,
+        "faces": 360,
+        "tris": 360,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -5.12,
+          -4.36,
+          3.43
+        ],
+        "bbox_blender_max": [
+          5.7638,
+          4.025,
+          6.61
+        ],
+        "size_blender": [
+          10.8838,
+          8.385,
+          3.18
+        ],
+        "size_roblox": [
+          10.8838,
+          3.18,
+          8.385
+        ]
+      },
+      {
+        "name": "NMT_Env_LapakBazar_Kaca",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -5.03,
+          -4.205,
+          3.55
+        ],
+        "bbox_blender_max": [
+          -1.57,
+          -2.895,
+          4.82
+        ],
+        "size_blender": [
+          3.46,
+          1.31,
+          1.27
+        ],
+        "size_roblox": [
+          3.46,
+          1.27,
+          1.31
+        ]
+      },
+      {
+        "name": "NMT_Env_LapakBazar_Lampion",
+        "verts": 40,
+        "faces": 72,
+        "tris": 72,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -5.785,
+          -5.21,
+          7.51
+        ],
+        "bbox_blender_max": [
+          5.785,
+          -4.09,
+          8.79
+        ],
+        "size_blender": [
+          11.57,
+          1.12,
+          1.28
+        ],
+        "size_roblox": [
+          11.57,
+          1.28,
+          1.12
+        ]
+      },
+      {
+        "name": "NMT_Env_LapakBazar_Bohlam",
+        "verts": 100,
+        "faces": 164,
+        "tris": 164,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -5.1235,
+          -5.1651,
+          8.95
+        ],
+        "bbox_blender_max": [
+          5.1235,
+          -4.8161,
+          11.52
+        ],
+        "size_blender": [
+          10.247,
+          0.349,
+          2.57
+        ],
+        "size_roblox": [
+          10.247,
+          2.57,
+          0.349
+        ]
+      },
+      {
+        "name": "NMT_Env_LapakBazar_Atap",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -7.1,
+          -5.15,
+          9.11
+        ],
+        "bbox_blender_max": [
+          7.1,
+          4.95,
+          11.41
+        ],
+        "size_blender": [
+          14.2,
+          10.1,
+          2.3
+        ],
+        "size_roblox": [
+          14.2,
+          2.3,
+          10.1
+        ]
+      },
+      {
+        "name": "NMT_Env_LapakBazar_Valance",
+        "verts": 60,
+        "faces": 116,
+        "tris": 116,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -7.1,
+          -5.15,
+          8.4
+        ],
+        "bbox_blender_max": [
+          7.1,
+          -5.01,
+          9.22
+        ],
+        "size_blender": [
+          14.2,
+          0.14,
+          0.82
+        ],
+        "size_roblox": [
+          14.2,
+          0.82,
+          0.14
+        ]
+      },
+      {
+        "name": "NMT_Env_LapakBazar_Papan",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -4.575,
+          -4.99,
+          9.595
+        ],
+        "bbox_blender_max": [
+          4.575,
+          -4.85,
+          11.445
+        ],
+        "size_blender": [
+          9.15,
+          0.14,
+          1.85
+        ],
+        "size_roblox": [
+          9.15,
+          1.85,
+          0.14
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -7.1,
+      -5.21,
+      0.0
+    ],
+    "bbox_blender_max": [
+      7.1,
+      4.95,
+      11.73
+    ],
+    "size_roblox": [
+      14.2,
+      11.73,
+      10.16
+    ],
+    "total_budget": 1200,
+    "clear_valance_y": 8.399999999999999,
+    "counter_top_y": 3.43,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_LapakBazar_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_LapakBazar_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_LapakBazar_3Q.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_LapakBazar_3Q_AlphaTest.png"
+    ]
+  },
+  "NMT_Env_PlanterBox": {
+    "asset": "NMT_Env_PlanterBox",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_PlanterBox.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_PlanterBox.fbx",
+    "fbx_bytes": 78284,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_PlanterBox.glb",
+    "glb_bytes": 62284,
+    "total_tris": 210,
+    "submeshes": [
+      {
+        "name": "NMT_Env_PlanterBox_Kayu",
+        "verts": 56,
+        "faces": 84,
+        "tris": 84,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -4.14,
+          -1.14,
+          0.0
+        ],
+        "bbox_blender_max": [
+          4.14,
+          1.14,
+          1.41
+        ],
+        "size_blender": [
+          8.28,
+          2.28,
+          1.41
+        ],
+        "size_roblox": [
+          8.28,
+          1.41,
+          2.28
+        ]
+      },
+      {
+        "name": "NMT_Env_PlanterBox_Daun",
+        "verts": 69,
+        "faces": 126,
+        "tris": 126,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -3.7236,
+          -0.9529,
+          0.9738
+        ],
+        "bbox_blender_max": [
+          3.7633,
+          0.9625,
+          2.8968
+        ],
+        "size_blender": [
+          7.4869,
+          1.9154,
+          1.923
+        ],
+        "size_roblox": [
+          7.4869,
+          1.923,
+          1.9154
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -4.14,
+      -1.14,
+      0.0
+    ],
+    "bbox_blender_max": [
+      4.14,
+      1.14,
+      2.8968
+    ],
+    "size_roblox": [
+      8.28,
+      2.8968,
+      2.28
+    ],
+    "total_budget": 250,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PlanterBox_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PlanterBox_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PlanterBox_3Q.png"
+    ]
+  }
+}

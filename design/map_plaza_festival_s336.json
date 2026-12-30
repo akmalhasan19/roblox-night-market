@@ -1,0 +1,73 @@
+{
+  "name": "NightMarket_SW_LBazaar_S336",
+  "profile": "default",
+  "ground_is_parts": "Flat urban night-market corridor & festival plaza with SW L-shaped bazaar court; elevations 0.60/1.00/1.35 preserved for 138 unit tests and 204 prompts",
+  "parts_are_deliberate": "Layout prover spec for Sesi 33.6: adds 5 non-player decorative bazaar stalls in an L-shape in the SW corner, 5 active MejaMakan seating tables, and 3 low PlanterBoxes behind Plot_01..03. Road clipped to fenced plaza X span [-104..104] for clean P11/P16 checks.",
+  "volume": {
+    "bounds": [[-105, -20, -269], [105, 100, 1]],
+    "killPlane": -20,
+    "ringOutOffset": 10,
+    "lift": 0
+  },
+  "parts": [
+    {"id": "Plaza_Paving_Main", "size": [208, 1.0, 268], "pos": [0, 0.5, -134], "roles": ["arena_floor", "plaza"]},
+
+    {"id": "Plot_01", "size": [16, 0.35, 24], "pos": [-25, 1.175, -24], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_02", "size": [16, 0.35, 24], "pos": [-25, 1.175, -50], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_03", "size": [16, 0.35, 24], "pos": [-25, 1.175, -76], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_04", "size": [16, 0.35, 24], "pos": [-25, 1.175, -118], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_05", "size": [16, 0.35, 24], "pos": [-25, 1.175, -144], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_06", "size": [16, 0.35, 24], "pos": [-25, 1.175, -170], "roles": ["plot", "kuliner"], "grounded": true},
+
+    {"id": "Plot_07", "size": [16, 0.35, 24], "pos": [25, 1.175, -24], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_08", "size": [16, 0.35, 24], "pos": [25, 1.175, -50], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_09", "size": [16, 0.35, 24], "pos": [25, 1.175, -76], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_10", "size": [16, 0.35, 24], "pos": [25, 1.175, -102], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_11", "size": [16, 0.35, 24], "pos": [25, 1.175, -128], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_12", "size": [16, 0.35, 24], "pos": [25, 1.175, -170], "roles": ["plot", "kuliner"], "grounded": true},
+
+    {"id": "Bazar_W1_MartabakManis", "size": [9.9, 11.6, 14.0], "pos": [-90.45, 6.8, -28.0], "roles": ["bazaar_stall", "signpost"], "grounded": true},
+    {"id": "Bazar_W2_KerakTelor",    "size": [9.9, 11.6, 14.0], "pos": [-90.45, 6.8, -43.2], "roles": ["bazaar_stall", "signpost"], "grounded": true},
+    {"id": "Bazar_W3_BaksoMalam",    "size": [9.9, 11.6, 14.0], "pos": [-90.45, 6.8, -58.4], "roles": ["bazaar_stall", "signpost"], "grounded": true},
+    {"id": "Bazar_S1_WedangRonde",   "size": [14.0, 11.6, 9.9], "pos": [-75.50, 6.8, -13.75], "roles": ["bazaar_stall", "signpost"], "grounded": true},
+    {"id": "Bazar_S2_EsTeler",       "size": [14.0, 11.6, 9.9], "pos": [-60.30, 6.8, -13.75], "roles": ["bazaar_stall", "signpost"], "grounded": true},
+
+    {"id": "Meja_SW_01", "size": [6.8, 3.3, 5.8], "pos": [-71.0, 2.65, -32.0], "yaw": 12,  "roles": ["seating", "pocket"], "grounded": true, "decor": true},
+    {"id": "Meja_SW_02", "size": [6.8, 3.3, 5.8], "pos": [-71.5, 2.65, -49.5], "yaw": -14, "roles": ["seating", "pocket"], "grounded": true, "decor": true},
+    {"id": "Meja_SW_03", "size": [6.8, 3.3, 5.8], "pos": [-56.0, 2.65, -33.0], "yaw": -9,  "roles": ["seating", "pocket"], "grounded": true, "decor": true},
+    {"id": "Meja_SW_04", "size": [6.8, 3.3, 5.8], "pos": [-56.5, 2.65, -50.0], "yaw": 17,  "roles": ["seating", "pocket"], "grounded": true, "decor": true},
+    {"id": "Meja_SW_05", "size": [6.8, 3.3, 5.8], "pos": [-68.5, 2.65, -64.0], "yaw": 7,   "roles": ["seating", "pocket"], "grounded": true, "decor": true},
+
+    {"id": "Planter_P01", "size": [2.2, 2.7, 8.0], "pos": [-34.6, 2.35, -29.5], "roles": ["dressing"], "grounded": true, "decor": true},
+    {"id": "Planter_P02", "size": [2.2, 2.7, 6.8], "pos": [-34.6, 2.35, -49.0], "roles": ["dressing"], "grounded": true, "decor": true},
+    {"id": "Planter_P03", "size": [2.2, 2.7, 8.0], "pos": [-34.6, 2.35, -76.0], "roles": ["dressing"], "grounded": true, "decor": true},
+
+    {"id": "Pad_Panggung",       "size": [56, 0.08, 34], "pos": [0, 1.04, -230],  "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_BangkuPenonton", "size": [40, 0.08, 22], "pos": [0, 1.04, -196],  "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_Bianglala",      "size": [58, 0.08, 42], "pos": [69, 1.04, -234], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_KomediPutar",    "size": [44, 0.08, 44], "pos": [72, 1.04, -148], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_KoraKora",       "size": [36, 0.08, 48], "pos": [72, 1.04, -92],  "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_BomBomCar",      "size": [44, 0.08, 34], "pos": [72, 1.04, -38],  "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_TendaPermainan", "size": [36, 0.08, 72], "pos": [-72, 1.04, -110],"roles": ["attraction_pad"], "grounded": true, "decor": true},
+
+    {"id": "Barrier_North",      "size": [210, 14, 2], "pos": [0, 7, -268],  "roles": ["boundary"], "barrier": true, "visible": false},
+    {"id": "Barrier_West",       "size": [2, 14, 270], "pos": [-104, 7, -134], "roles": ["boundary"], "barrier": true, "visible": false},
+    {"id": "Barrier_East",       "size": [2, 14, 270], "pos": [104, 7, -134],  "roles": ["boundary"], "barrier": true, "visible": false},
+    {"id": "Barrier_South",      "size": [210, 14, 2], "pos": [0, 7, 0],     "roles": ["boundary"], "barrier": true, "visible": false}
+  ],
+  "spawns": [[0, 3.0, -10], [-40, 3.0, -97], [-63, 3.0, -40], [40, 3.0, -149]],
+  "intent": {
+    "reachable": [
+      "Plaza_Paving_Main",
+      "Plot_01", "Plot_02", "Plot_03", "Plot_04", "Plot_05", "Plot_06",
+      "Plot_07", "Plot_08", "Plot_09", "Plot_10", "Plot_11", "Plot_12"
+    ],
+    "transit": [
+      "Bazar_W1_MartabakManis", "Bazar_W2_KerakTelor", "Bazar_W3_BaksoMalam",
+      "Bazar_S1_WedangRonde", "Bazar_S2_EsTeler"
+    ],
+    "reachableOnlyBy": {},
+    "ringOut": {"counterplay": "none", "minWindow": 0.0, "from": []}
+  },
+  "sightlines": {"minClearFraction": 0.25, "maxClearFraction": 1.0}
+}

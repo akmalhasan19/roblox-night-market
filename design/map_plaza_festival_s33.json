@@ -1,0 +1,58 @@
+{
+  "name": "NightMarket_DenseCorridor_S33",
+  "profile": "default",
+  "ground_is_parts": "Flat urban night-market corridor & festival plaza; elevations 0.60/1.00/1.35 preserved for 138 unit tests and 204 prompts",
+  "parts_are_deliberate": "Layout greybox/prover spec following Gambar 2 intimate flanking stall corridor opening straight to unobstructed Panggung, giant Bianglala, and fireworks",
+  "open_edges": "Front asphalt road & surrounding hillside backdrop extend outside the fenced plaza; inner plaza is sealed by Barrier_* walls and NMT_Env_PagarKeliling",
+  "volume": {
+    "bounds": [[-104, -20, -256], [104, 100, 35]],
+    "killPlane": -20,
+    "ringOutOffset": 10,
+    "lift": 0
+  },
+  "parts": [
+    {"id": "Road_Asphalt", "size": [480, 0.6, 26], "pos": [0, 0.3, 22], "roles": ["road", "arena_floor"]},
+    {"id": "Curb_Front", "size": [480, 1.0, 9], "pos": [0, 0.5, 4.5], "roles": ["sidewalk", "arena_floor"]},
+    {"id": "Plaza_Paving_Main", "size": [208, 1.0, 252], "pos": [0, 0.5, -126], "roles": ["arena_floor", "plaza"]},
+
+    {"id": "Plot_01", "size": [16, 0.35, 24], "pos": [-25, 1.175, -24], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_02", "size": [16, 0.35, 24], "pos": [-25, 1.175, -50], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_03", "size": [16, 0.35, 24], "pos": [-25, 1.175, -76], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_04", "size": [16, 0.35, 24], "pos": [-25, 1.175, -102], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_05", "size": [16, 0.35, 24], "pos": [-25, 1.175, -128], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_06", "size": [16, 0.35, 24], "pos": [-25, 1.175, -154], "roles": ["plot", "kuliner"], "grounded": true},
+
+    {"id": "Plot_07", "size": [16, 0.35, 24], "pos": [25, 1.175, -24], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_08", "size": [16, 0.35, 24], "pos": [25, 1.175, -50], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_09", "size": [16, 0.35, 24], "pos": [25, 1.175, -76], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_10", "size": [16, 0.35, 24], "pos": [25, 1.175, -102], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_11", "size": [16, 0.35, 24], "pos": [25, 1.175, -128], "roles": ["plot", "kuliner"], "grounded": true},
+    {"id": "Plot_12", "size": [16, 0.35, 24], "pos": [25, 1.175, -154], "roles": ["plot", "kuliner"], "grounded": true},
+
+    {"id": "Pad_Panggung", "size": [56, 0.08, 34], "pos": [0, 1.04, -214], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_BangkuPenonton", "size": [40, 0.08, 22], "pos": [0, 1.04, -180], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_Bianglala", "size": [68, 0.08, 56], "pos": [66, 1.04, -216], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_KomediPutar", "size": [44, 0.08, 44], "pos": [72, 1.04, -148], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_KoraKora", "size": [36, 0.08, 48], "pos": [72, 1.04, -92], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_BomBomCar", "size": [44, 0.08, 34], "pos": [72, 1.04, -38], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+    {"id": "Pad_TendaPermainan", "size": [36, 0.08, 72], "pos": [-72, 1.04, -110], "roles": ["attraction_pad"], "grounded": true, "decor": true},
+
+    {"id": "Barrier_North", "size": [212, 14, 2], "pos": [0, 7, -252], "roles": ["boundary"], "barrier": true, "visible": false},
+    {"id": "Barrier_West", "size": [2, 14, 256], "pos": [-104, 7, -126], "roles": ["boundary"], "barrier": true, "visible": false},
+    {"id": "Barrier_East", "size": [2, 14, 256], "pos": [104, 7, -126], "roles": ["boundary"], "barrier": true, "visible": false},
+    {"id": "Barrier_SouthLeft", "size": [92, 14, 2], "pos": [-58, 7, 0], "roles": ["boundary"], "barrier": true, "visible": false},
+    {"id": "Barrier_SouthRight", "size": [92, 14, 2], "pos": [58, 7, 0], "roles": ["boundary"], "barrier": true, "visible": false}
+  ],
+  "spawns": [[0, 3.0, 14], [-12, 3.0, -24]],
+  "intent": {
+    "reachable": [
+      "Road_Asphalt", "Curb_Front", "Plaza_Paving_Main",
+      "Plot_01", "Plot_02", "Plot_03", "Plot_04", "Plot_05", "Plot_06",
+      "Plot_07", "Plot_08", "Plot_09", "Plot_10", "Plot_11", "Plot_12"
+    ],
+    "transit": [],
+    "reachableOnlyBy": {},
+    "ringOut": {"counterplay": "none", "minWindow": 0.0, "from": []}
+  },
+  "sightlines": {"minClearFraction": 0.25, "maxClearFraction": 1.0}
+}

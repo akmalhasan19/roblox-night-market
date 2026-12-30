@@ -1,0 +1,17 @@
+{
+  "textures": {
+    "NMT_Kanopi_Stripe_Merah": "rbxassetid://113380903866646",
+    "NMT_Kanopi_Stripe_Kuning": "rbxassetid://72511961738810",
+    "NMT_Kanopi_Stripe_Biru": "rbxassetid://112283253039755",
+    "NMT_Kanopi_Stripe_Oranye": "rbxassetid://74962500650240",
+    "NMT_Kanopi_Stripe_Hijau": "rbxassetid://89761602689049",
+    "NMT_SemakOrganik_Daun_Muted": "rbxassetid://89367943903894"
+  },
+  "signage": {
+    "NMT_Sign_MartabakManis": "rbxassetid://79282613898290",
+    "NMT_Sign_KerakTelor": "rbxassetid://82432593986666",
+    "NMT_Sign_BaksoMalam": "rbxassetid://121728889157506",
+    "NMT_Sign_WedangRonde": "rbxassetid://135734381200502",
+    "NMT_Sign_EsTeler": "rbxassetid://109165267744374"
+  }
+}
