@@ -1,0 +1,39 @@
+{
+  "account": "JRCRunning12",
+  "uploaded_at_session": "Sesi 31 (Gelombang 4B-2)",
+  "material_variants": {
+    "NMT_PavingBataHangat": {
+      "BaseMaterial": "Pavement",
+      "ColorMap": "rbxassetid://114898669313380",
+      "NormalMap": "rbxassetid://102922796285938",
+      "RoughnessMap": "rbxassetid://105858426002708",
+      "StudsPerTile": 12
+    },
+    "NMT_RumputMalam": {
+      "BaseMaterial": "Grass",
+      "ColorMap": "rbxassetid://84142429557884",
+      "NormalMap": "rbxassetid://111780321221153",
+      "RoughnessMap": "rbxassetid://127423756529418",
+      "StudsPerTile": 18
+    },
+    "NMT_AspalHangat": {
+      "BaseMaterial": "Asphalt",
+      "ColorMap": "rbxassetid://127622689804598",
+      "NormalMap": "rbxassetid://122552966956563",
+      "RoughnessMap": "rbxassetid://108154980091931",
+      "StudsPerTile": 16
+    },
+    "NMT_BataMerahHangat": {
+      "BaseMaterial": "Brick",
+      "ColorMap": "rbxassetid://131616187643968",
+      "NormalMap": "rbxassetid://91969377732920",
+      "RoughnessMap": "rbxassetid://101579451425013",
+      "StudsPerTile": 8
+    }
+  },
+  "signage_2d": {
+    "NMT_Sign_GerbangFestival": "rbxassetid://71960908462761",
+    "NMT_Sign_LoketTiket": "rbxassetid://117825074577222",
+    "NMT_Sign_PapanMenu": "rbxassetid://75418871753450"
+  }
+}

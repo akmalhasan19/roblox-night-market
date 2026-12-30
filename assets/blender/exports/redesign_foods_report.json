@@ -1,0 +1,610 @@
+{
+  "NMT_Menu_BobaCup_A": {
+    "asset": "NMT_Menu_BobaCup_A",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\kedai_boba\\NMT_Menu_BobaCup_A.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Menu_BobaCup_A.fbx",
+    "fbx_bytes": 461468,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Menu_BobaCup_A.glb",
+    "glb_bytes": 452204,
+    "total_tris": 1952,
+    "submeshes": [
+      {
+        "name": "NMT_Menu_BobaCup_A_Cup",
+        "verts": 282,
+        "faces": 560,
+        "tris": 560,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.354,
+          -0.354,
+          0.068
+        ],
+        "bbox_blender_max": [
+          0.354,
+          0.354,
+          0.905
+        ],
+        "size_blender": [
+          0.708,
+          0.708,
+          0.837
+        ],
+        "size_roblox": [
+          0.708,
+          0.837,
+          0.708
+        ]
+      },
+      {
+        "name": "NMT_Menu_BobaCup_A_Isi",
+        "verts": 170,
+        "faces": 336,
+        "tris": 336,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.312,
+          -0.312,
+          0.095
+        ],
+        "bbox_blender_max": [
+          0.312,
+          0.312,
+          0.868
+        ],
+        "size_blender": [
+          0.624,
+          0.624,
+          0.773
+        ],
+        "size_roblox": [
+          0.624,
+          0.773,
+          0.624
+        ]
+      },
+      {
+        "name": "NMT_Menu_BobaCup_A_Tutup",
+        "verts": 546,
+        "faces": 1056,
+        "tris": 1056,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.39,
+          -0.39,
+          0.0
+        ],
+        "bbox_blender_max": [
+          0.39,
+          0.39,
+          1.3982
+        ],
+        "size_blender": [
+          0.78,
+          0.78,
+          1.3982
+        ],
+        "size_roblox": [
+          0.78,
+          1.3982,
+          0.78
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -0.39,
+      -0.39,
+      0.0
+    ],
+    "bbox_blender_max": [
+      0.39,
+      0.39,
+      1.3982
+    ],
+    "size_roblox": [
+      0.78,
+      1.3982,
+      0.78
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_BobaCup_A_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_BobaCup_A_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_BobaCup_A_3Q.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_BobaCup_A_3Q_AlphaTest.png"
+    ]
+  },
+  "NMT_Menu_EsLimun_A": {
+    "asset": "NMT_Menu_EsLimun_A",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\sate_malam\\NMT_Menu_EsLimun_A.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Menu_EsLimun_A.fbx",
+    "fbx_bytes": 545244,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Menu_EsLimun_A.glb",
+    "glb_bytes": 533996,
+    "total_tris": 1988,
+    "submeshes": [
+      {
+        "name": "NMT_Menu_EsLimun_A_Gelas",
+        "verts": 394,
+        "faces": 780,
+        "tris": 780,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.385,
+          -0.385,
+          0.065
+        ],
+        "bbox_blender_max": [
+          0.6158,
+          0.385,
+          0.868
+        ],
+        "size_blender": [
+          1.0008,
+          0.77,
+          0.803
+        ],
+        "size_roblox": [
+          1.0008,
+          0.803,
+          0.77
+        ]
+      },
+      {
+        "name": "NMT_Menu_EsLimun_A_Isi",
+        "verts": 146,
+        "faces": 288,
+        "tris": 288,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.33,
+          -0.33,
+          0.11
+        ],
+        "bbox_blender_max": [
+          0.33,
+          0.33,
+          0.76
+        ],
+        "size_blender": [
+          0.66,
+          0.66,
+          0.65
+        ],
+        "size_roblox": [
+          0.66,
+          0.65,
+          0.66
+        ]
+      },
+      {
+        "name": "NMT_Menu_EsLimun_A_Aksen",
+        "verts": 498,
+        "faces": 920,
+        "tris": 920,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.4895,
+          -0.4018,
+          0.0
+        ],
+        "bbox_blender_max": [
+          0.408,
+          0.4018,
+          1.2068
+        ],
+        "size_blender": [
+          0.8975,
+          0.8036,
+          1.2068
+        ],
+        "size_roblox": [
+          0.8975,
+          1.2068,
+          0.8036
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -0.4895,
+      -0.4018,
+      0.0
+    ],
+    "bbox_blender_max": [
+      0.6158,
+      0.4018,
+      1.2068
+    ],
+    "size_roblox": [
+      1.1053,
+      1.2068,
+      0.8036
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_EsLimun_A_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_EsLimun_A_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_EsLimun_A_3Q.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_EsLimun_A_3Q_AlphaTest.png"
+    ]
+  },
+  "NMT_Menu_JagungBakar": {
+    "asset": "NMT_Menu_JagungBakar",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\sate_malam\\NMT_Menu_JagungBakar.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Menu_JagungBakar.fbx",
+    "fbx_bytes": 547740,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Menu_JagungBakar.glb",
+    "glb_bytes": 535296,
+    "total_tris": 1592,
+    "submeshes": [
+      {
+        "name": "NMT_Menu_JagungBakar_Bonggol",
+        "verts": 404,
+        "faces": 800,
+        "tris": 800,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.5567,
+          -0.4401,
+          0.0315
+        ],
+        "bbox_blender_max": [
+          0.5584,
+          0.6202,
+          0.4243
+        ],
+        "size_blender": [
+          1.1151,
+          1.0603,
+          0.3928
+        ],
+        "size_roblox": [
+          1.1151,
+          0.3928,
+          1.0603
+        ]
+      },
+      {
+        "name": "NMT_Menu_JagungBakar_Tangkai",
+        "verts": 412,
+        "faces": 792,
+        "tris": 792,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.6681,
+          0.0089,
+          0.0
+        ],
+        "bbox_blender_max": [
+          0.6152,
+          1.1,
+          0.4729
+        ],
+        "size_blender": [
+          1.2833,
+          1.0911,
+          0.4729
+        ],
+        "size_roblox": [
+          1.2833,
+          0.4729,
+          1.0911
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -0.6681,
+      -0.4401,
+      0.0
+    ],
+    "bbox_blender_max": [
+      0.6152,
+      1.1,
+      0.4729
+    ],
+    "size_roblox": [
+      1.2833,
+      0.4729,
+      1.5401
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_JagungBakar_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_JagungBakar_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_JagungBakar_3Q.png"
+    ]
+  },
+  "NMT_Menu_Sate_A": {
+    "asset": "NMT_Menu_Sate_A",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\sate_malam\\NMT_Menu_Sate_A.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Menu_Sate_A.fbx",
+    "fbx_bytes": 228716,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Menu_Sate_A.glb",
+    "glb_bytes": 214584,
+    "total_tris": 1224,
+    "submeshes": [
+      {
+        "name": "NMT_Menu_Sate_A_Daging",
+        "verts": 504,
+        "faces": 960,
+        "tris": 960,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.9043,
+          -0.5969,
+          0.0
+        ],
+        "bbox_blender_max": [
+          0.9148,
+          0.5763,
+          0.4111
+        ],
+        "size_blender": [
+          1.8191,
+          1.1732,
+          0.4111
+        ],
+        "size_roblox": [
+          1.8191,
+          0.4111,
+          1.1732
+        ]
+      },
+      {
+        "name": "NMT_Menu_Sate_A_Tusuk",
+        "verts": 144,
+        "faces": 264,
+        "tris": 264,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.724,
+          -0.8,
+          0.1625
+        ],
+        "bbox_blender_max": [
+          0.724,
+          0.8,
+          0.2505
+        ],
+        "size_blender": [
+          1.448,
+          1.6,
+          0.088
+        ],
+        "size_roblox": [
+          1.448,
+          0.088,
+          1.6
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -0.9043,
+      -0.8,
+      0.0
+    ],
+    "bbox_blender_max": [
+      0.9148,
+      0.8,
+      0.4111
+    ],
+    "size_roblox": [
+      1.8191,
+      0.4111,
+      1.6
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Sate_A_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Sate_A_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Sate_A_3Q.png"
+    ]
+  },
+  "NMT_Menu_Sate_B": {
+    "asset": "NMT_Menu_Sate_B",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\sate_malam\\NMT_Menu_Sate_B.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Menu_Sate_B.fbx",
+    "fbx_bytes": 495116,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Menu_Sate_B.glb",
+    "glb_bytes": 478028,
+    "total_tris": 1504,
+    "submeshes": [
+      {
+        "name": "NMT_Menu_Sate_B_Daging",
+        "verts": 372,
+        "faces": 720,
+        "tris": 720,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.7497,
+          -0.5636,
+          0.0371
+        ],
+        "bbox_blender_max": [
+          0.7344,
+          0.4896,
+          0.5159
+        ],
+        "size_blender": [
+          1.4841,
+          1.0532,
+          0.4788
+        ],
+        "size_roblox": [
+          1.4841,
+          0.4788,
+          1.0532
+        ]
+      },
+      {
+        "name": "NMT_Menu_Sate_B_Tusuk",
+        "verts": 412,
+        "faces": 784,
+        "tris": 784,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.83,
+          -0.7821,
+          0.0
+        ],
+        "bbox_blender_max": [
+          0.83,
+          0.8022,
+          0.326
+        ],
+        "size_blender": [
+          1.66,
+          1.5843,
+          0.326
+        ],
+        "size_roblox": [
+          1.66,
+          0.326,
+          1.5843
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -0.83,
+      -0.7821,
+      0.0
+    ],
+    "bbox_blender_max": [
+      0.83,
+      0.8022,
+      0.5159
+    ],
+    "size_roblox": [
+      1.66,
+      0.5159,
+      1.5843
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Sate_B_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Sate_B_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Sate_B_3Q.png"
+    ]
+  },
+  "NMT_Menu_Wok_A": {
+    "asset": "NMT_Menu_Wok_A",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\wok_api_malam\\NMT_Menu_Wok_A.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Menu_Wok_A.fbx",
+    "fbx_bytes": 494348,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Menu_Wok_A.glb",
+    "glb_bytes": 478272,
+    "total_tris": 2018,
+    "submeshes": [
+      {
+        "name": "NMT_Menu_Wok_A_Wajan",
+        "verts": 529,
+        "faces": 1026,
+        "tris": 1026,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.9,
+          -1.0378,
+          0.0
+        ],
+        "bbox_blender_max": [
+          0.9,
+          1.553,
+          0.606
+        ],
+        "size_blender": [
+          1.8,
+          2.5908,
+          0.606
+        ],
+        "size_roblox": [
+          1.8,
+          0.606,
+          2.5908
+        ]
+      },
+      {
+        "name": "NMT_Menu_Wok_A_Isi",
+        "verts": 518,
+        "faces": 992,
+        "tris": 992,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.637,
+          -0.6802,
+          0.165
+        ],
+        "bbox_blender_max": [
+          0.6201,
+          0.6481,
+          0.5694
+        ],
+        "size_blender": [
+          1.2571,
+          1.3283,
+          0.4044
+        ],
+        "size_roblox": [
+          1.2571,
+          0.4044,
+          1.3283
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -0.9,
+      -1.0378,
+      0.0
+    ],
+    "bbox_blender_max": [
+      0.9,
+      1.553,
+      0.606
+    ],
+    "size_roblox": [
+      1.8,
+      0.606,
+      2.5908
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Wok_A_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Wok_A_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Menu_Wok_A_3Q.png"
+    ]
+  }
+}

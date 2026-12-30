@@ -1,0 +1,473 @@
+{
+  "NMT_SateMalam_Grill": {
+    "asset": "NMT_SateMalam_Grill",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\sate_malam\\NMT_SateMalam_Grill.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_SateMalam_Grill.fbx",
+    "fbx_bytes": 474380,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_SateMalam_Grill.glb",
+    "glb_bytes": 560620,
+    "total_tris": 2556,
+    "submeshes": [
+      {
+        "name": "NMT_SateMalam_Grill",
+        "verts": 1560,
+        "faces": 2556,
+        "tris": 2556,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -3.602,
+          -1.4,
+          0.0
+        ],
+        "bbox_blender_max": [
+          3.602,
+          1.4,
+          3.0
+        ],
+        "size_blender": [
+          7.204,
+          2.8,
+          3.0
+        ],
+        "size_roblox": [
+          7.204,
+          3.0,
+          2.8
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -3.602,
+      -1.4,
+      0.0
+    ],
+    "bbox_blender_max": [
+      3.602,
+      1.4,
+      3.0
+    ],
+    "size_roblox": [
+      7.204,
+      3.0,
+      2.8
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Grill_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Grill_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Grill_3Q.png"
+    ]
+  },
+  "NMT_WokApiMalam_Stove": {
+    "asset": "NMT_WokApiMalam_Stove",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\wok_api_malam\\NMT_WokApiMalam_Stove.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_WokApiMalam_Stove.fbx",
+    "fbx_bytes": 518940,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_WokApiMalam_Stove.glb",
+    "glb_bytes": 552104,
+    "total_tris": 2768,
+    "submeshes": [
+      {
+        "name": "NMT_WokApiMalam_Stove",
+        "verts": 1542,
+        "faces": 2768,
+        "tris": 2768,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.5,
+          -1.6276,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.5,
+          1.62,
+          3.0
+        ],
+        "size_blender": [
+          5.0,
+          3.2476,
+          3.0
+        ],
+        "size_roblox": [
+          5.0,
+          3.0,
+          3.2476
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -2.5,
+      -1.6276,
+      0.0
+    ],
+    "bbox_blender_max": [
+      2.5,
+      1.62,
+      3.0
+    ],
+    "size_roblox": [
+      5.0,
+      3.0,
+      3.2476
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Stove_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Stove_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Stove_3Q.png"
+    ]
+  },
+  "NMT_KedaiBoba_Dispenser": {
+    "asset": "NMT_KedaiBoba_Dispenser",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\kedai_boba\\NMT_KedaiBoba_Dispenser.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_KedaiBoba_Dispenser.fbx",
+    "fbx_bytes": 509564,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_KedaiBoba_Dispenser.glb",
+    "glb_bytes": 548428,
+    "total_tris": 2752,
+    "submeshes": [
+      {
+        "name": "NMT_KedaiBoba_Dispenser",
+        "verts": 1569,
+        "faces": 2752,
+        "tris": 2752,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.1,
+          -1.2,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.1,
+          1.2,
+          5.2
+        ],
+        "size_blender": [
+          4.2,
+          2.4,
+          5.2
+        ],
+        "size_roblox": [
+          4.2,
+          5.2,
+          2.4
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -2.1,
+      -1.2,
+      0.0
+    ],
+    "bbox_blender_max": [
+      2.1,
+      1.2,
+      5.2
+    ],
+    "size_roblox": [
+      4.2,
+      5.2,
+      2.4
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Dispenser_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Dispenser_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Dispenser_3Q.png"
+    ]
+  },
+  "NMT_Lapak_Counter_A": {
+    "asset": "NMT_Lapak_Counter_A",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\shared\\NMT_Lapak_Counter_A.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Lapak_Counter_A.fbx",
+    "fbx_bytes": 490492,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Lapak_Counter_A.glb",
+    "glb_bytes": 580788,
+    "total_tris": 2536,
+    "submeshes": [
+      {
+        "name": "NMT_Lapak_Counter_A",
+        "verts": 1378,
+        "faces": 2536,
+        "tris": 2536,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -4.0,
+          -1.5,
+          0.0
+        ],
+        "bbox_blender_max": [
+          4.0,
+          1.5,
+          3.0
+        ],
+        "size_blender": [
+          8.0,
+          3.0,
+          3.0
+        ],
+        "size_roblox": [
+          8.0,
+          3.0,
+          3.0
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -4.0,
+      -1.5,
+      0.0
+    ],
+    "bbox_blender_max": [
+      4.0,
+      1.5,
+      3.0
+    ],
+    "size_roblox": [
+      8.0,
+      3.0,
+      3.0
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Lapak_Counter_A_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Lapak_Counter_A_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Lapak_Counter_A_3Q.png"
+    ]
+  },
+  "NMT_Prop_TrashBin": {
+    "asset": "NMT_Prop_TrashBin",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\sate_malam\\NMT_Prop_TrashBin.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Prop_TrashBin.fbx",
+    "fbx_bytes": 434012,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Prop_TrashBin.glb",
+    "glb_bytes": 447676,
+    "total_tris": 956,
+    "submeshes": [
+      {
+        "name": "NMT_Prop_TrashBin",
+        "verts": 590,
+        "faces": 956,
+        "tris": 956,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.95,
+          -0.95,
+          0.0
+        ],
+        "bbox_blender_max": [
+          0.95,
+          0.95,
+          2.5
+        ],
+        "size_blender": [
+          1.9,
+          1.9,
+          2.5
+        ],
+        "size_roblox": [
+          1.9,
+          2.5,
+          1.9
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -0.95,
+      -0.95,
+      0.0
+    ],
+    "bbox_blender_max": [
+      0.95,
+      0.95,
+      2.5
+    ],
+    "size_roblox": [
+      1.9,
+      2.5,
+      1.9
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Prop_TrashBin_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Prop_TrashBin_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Prop_TrashBin_3Q.png"
+    ]
+  },
+  "NMT_StreetGoal_Gong": {
+    "asset": "NMT_StreetGoal_Gong",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\street_goal\\NMT_StreetGoal_Gong.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_StreetGoal_Gong.fbx",
+    "fbx_bytes": 5619724,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_StreetGoal_Gong.glb",
+    "glb_bytes": 5679032,
+    "total_tris": 7292,
+    "submeshes": [
+      {
+        "name": "NMT_StreetGoal_Gong_Rangka",
+        "verts": 1800,
+        "faces": 3300,
+        "tris": 3300,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.1862,
+          -0.5438,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.1862,
+          0.5438,
+          5.2471
+        ],
+        "size_blender": [
+          4.3724,
+          1.0876,
+          5.2471
+        ],
+        "size_roblox": [
+          4.3724,
+          5.2471,
+          1.0876
+        ]
+      },
+      {
+        "name": "NMT_StreetGoal_Gong_Cakram",
+        "verts": 2020,
+        "faces": 3992,
+        "tris": 3992,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -1.35,
+          -0.32,
+          1.25
+        ],
+        "bbox_blender_max": [
+          1.35,
+          0.24,
+          4.55
+        ],
+        "size_blender": [
+          2.7,
+          0.56,
+          3.3
+        ],
+        "size_roblox": [
+          2.7,
+          3.3,
+          0.56
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -2.1862,
+      -0.5438,
+      0.0
+    ],
+    "bbox_blender_max": [
+      2.1862,
+      0.5438,
+      5.2471
+    ],
+    "size_roblox": [
+      4.3724,
+      5.2471,
+      1.0876
+    ],
+    "hinge_local_roblox": [
+      0.0,
+      4.55,
+      0.0
+    ],
+    "hero_pbr": true,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_Gong_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_Gong_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_Gong_3Q.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_Gong_3Q_Swing10.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_Gong_Side_SwingPos10.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_Gong_Side_SwingNeg10.png"
+    ]
+  },
+  "NMT_StreetGoal_PapanSkor_A": {
+    "asset": "NMT_StreetGoal_PapanSkor_A",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\street_goal\\NMT_StreetGoal_PapanSkor_A.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_StreetGoal_PapanSkor_A.fbx",
+    "fbx_bytes": 3207100,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_StreetGoal_PapanSkor_A.glb",
+    "glb_bytes": 3284580,
+    "total_tris": 3192,
+    "submeshes": [
+      {
+        "name": "NMT_StreetGoal_PapanSkor_A",
+        "verts": 1820,
+        "faces": 3192,
+        "tris": 3192,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -3.1992,
+          -0.5434,
+          0.0
+        ],
+        "bbox_blender_max": [
+          3.1992,
+          0.5434,
+          5.4523
+        ],
+        "size_blender": [
+          6.3984,
+          1.0868,
+          5.4523
+        ],
+        "size_roblox": [
+          6.3984,
+          5.4523,
+          1.0868
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -3.1992,
+      -0.5434,
+      0.0
+    ],
+    "bbox_blender_max": [
+      3.1992,
+      0.5434,
+      5.4523
+    ],
+    "size_roblox": [
+      6.3984,
+      5.4523,
+      1.0868
+    ],
+    "score_panel_size_studs": [
+      5.6,
+      3.6
+    ],
+    "hero_pbr": true,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_PapanSkor_A_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_PapanSkor_A_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_StreetGoal_PapanSkor_A_3Q.png"
+    ]
+  }
+}

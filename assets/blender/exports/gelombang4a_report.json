@@ -1,0 +1,471 @@
+{
+  "NMT_SateMalam_Prep": {
+    "asset": "NMT_SateMalam_Prep",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\sate_malam\\NMT_SateMalam_Prep.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_SateMalam_Prep.fbx",
+    "fbx_bytes": 517628,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_SateMalam_Prep.glb",
+    "glb_bytes": 542916,
+    "total_tris": 2232,
+    "submeshes": [
+      {
+        "name": "NMT_SateMalam_Prep",
+        "verts": 1302,
+        "faces": 2232,
+        "tris": 2232,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.2,
+          -1.4,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.2,
+          1.4,
+          3.0
+        ],
+        "size_blender": [
+          4.4,
+          2.8,
+          3.0
+        ],
+        "size_roblox": [
+          4.4,
+          3.0,
+          2.8
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -2.2,
+      -1.4,
+      0.0
+    ],
+    "bbox_blender_max": [
+      2.2,
+      1.4,
+      3.0
+    ],
+    "size_roblox": [
+      4.4,
+      3.0,
+      2.8
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Prep_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Prep_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Prep_3Q.png"
+    ]
+  },
+  "NMT_SateMalam_Drink": {
+    "asset": "NMT_SateMalam_Drink",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\sate_malam\\NMT_SateMalam_Drink.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_SateMalam_Drink.fbx",
+    "fbx_bytes": 647964,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_SateMalam_Drink.glb",
+    "glb_bytes": 687628,
+    "total_tris": 3816,
+    "submeshes": [
+      {
+        "name": "NMT_SateMalam_Drink_Meja",
+        "verts": 1662,
+        "faces": 2924,
+        "tris": 2924,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.0,
+          -1.3,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.0,
+          1.3,
+          4.615
+        ],
+        "size_blender": [
+          4.0,
+          2.6,
+          4.615
+        ],
+        "size_roblox": [
+          4.0,
+          4.615,
+          2.6
+        ]
+      },
+      {
+        "name": "NMT_SateMalam_Drink_Jar",
+        "verts": 266,
+        "faces": 528,
+        "tris": 528,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          0.2,
+          -0.28,
+          3.41
+        ],
+        "bbox_blender_max": [
+          1.28,
+          0.8,
+          4.3
+        ],
+        "size_blender": [
+          1.08,
+          1.08,
+          0.89
+        ],
+        "size_roblox": [
+          1.08,
+          0.89,
+          1.08
+        ]
+      },
+      {
+        "name": "NMT_SateMalam_Drink_Isi",
+        "verts": 190,
+        "faces": 364,
+        "tris": 364,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          0.28,
+          -0.2,
+          3.46
+        ],
+        "bbox_blender_max": [
+          1.2,
+          0.72,
+          4.212
+        ],
+        "size_blender": [
+          0.92,
+          0.92,
+          0.752
+        ],
+        "size_roblox": [
+          0.92,
+          0.752,
+          0.92
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -2.0,
+      -1.3,
+      0.0
+    ],
+    "bbox_blender_max": [
+      2.0,
+      1.3,
+      4.615
+    ],
+    "size_roblox": [
+      4.0,
+      4.615,
+      2.6
+    ],
+    "es_limun_pad_roblox": [
+      1.28,
+      3.0,
+      -0.45
+    ],
+    "tabletop_y_roblox": 3.0,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Drink_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Drink_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Drink_3Q.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_SateMalam_Drink_3Q_AlphaTest.png"
+    ]
+  },
+  "NMT_WokApiMalam_Rack": {
+    "asset": "NMT_WokApiMalam_Rack",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\wok_api_malam\\NMT_WokApiMalam_Rack.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_WokApiMalam_Rack.fbx",
+    "fbx_bytes": 534348,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_WokApiMalam_Rack.glb",
+    "glb_bytes": 571416,
+    "total_tris": 2960,
+    "submeshes": [
+      {
+        "name": "NMT_WokApiMalam_Rack",
+        "verts": 1700,
+        "faces": 2960,
+        "tris": 2960,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.8,
+          -1.2,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.8,
+          1.2,
+          4.135
+        ],
+        "size_blender": [
+          5.6,
+          2.4,
+          4.135
+        ],
+        "size_roblox": [
+          5.6,
+          4.135,
+          2.4
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -2.8,
+      -1.2,
+      0.0
+    ],
+    "bbox_blender_max": [
+      2.8,
+      1.2,
+      4.135
+    ],
+    "size_roblox": [
+      5.6,
+      4.135,
+      2.4
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Rack_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Rack_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Rack_3Q.png"
+    ]
+  },
+  "NMT_WokApiMalam_Sauce": {
+    "asset": "NMT_WokApiMalam_Sauce",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\wok_api_malam\\NMT_WokApiMalam_Sauce.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_WokApiMalam_Sauce.fbx",
+    "fbx_bytes": 490940,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_WokApiMalam_Sauce.glb",
+    "glb_bytes": 522488,
+    "total_tris": 1952,
+    "submeshes": [
+      {
+        "name": "NMT_WokApiMalam_Sauce",
+        "verts": 1122,
+        "faces": 1952,
+        "tris": 1952,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.1,
+          -1.4,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.1,
+          1.4,
+          2.986
+        ],
+        "size_blender": [
+          4.2,
+          2.8,
+          2.986
+        ],
+        "size_roblox": [
+          4.2,
+          2.986,
+          2.8
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -2.1,
+      -1.4,
+      0.0
+    ],
+    "bbox_blender_max": [
+      2.1,
+      1.4,
+      2.986
+    ],
+    "size_roblox": [
+      4.2,
+      2.986,
+      2.8
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Sauce_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Sauce_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_WokApiMalam_Sauce_3Q.png"
+    ]
+  },
+  "NMT_KedaiBoba_Pot": {
+    "asset": "NMT_KedaiBoba_Pot",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\kedai_boba\\NMT_KedaiBoba_Pot.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_KedaiBoba_Pot.fbx",
+    "fbx_bytes": 786988,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_KedaiBoba_Pot.glb",
+    "glb_bytes": 814712,
+    "total_tris": 3208,
+    "submeshes": [
+      {
+        "name": "NMT_KedaiBoba_Pot_Panci",
+        "verts": 1306,
+        "faces": 2300,
+        "tris": 2300,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -1.8,
+          -1.4,
+          0.0
+        ],
+        "bbox_blender_max": [
+          1.8,
+          1.4,
+          3.5
+        ],
+        "size_blender": [
+          3.6,
+          2.8,
+          3.5
+        ],
+        "size_roblox": [
+          3.6,
+          3.5,
+          2.8
+        ]
+      },
+      {
+        "name": "NMT_KedaiBoba_Pot_Tutup",
+        "verts": 462,
+        "faces": 908,
+        "tris": 908,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.675,
+          -0.915,
+          3.479
+        ],
+        "bbox_blender_max": [
+          1.195,
+          0.955,
+          4.04
+        ],
+        "size_blender": [
+          1.87,
+          1.87,
+          0.561
+        ],
+        "size_roblox": [
+          1.87,
+          0.561,
+          1.87
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -1.8,
+      -1.4,
+      0.0
+    ],
+    "bbox_blender_max": [
+      1.8,
+      1.4,
+      4.04
+    ],
+    "size_roblox": [
+      3.6,
+      4.04,
+      2.8
+    ],
+    "pot_center_roblox": [
+      -0.26,
+      0.0,
+      0.02
+    ],
+    "lid_rest_y_roblox": 3.495,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Pot_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Pot_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Pot_3Q.png"
+    ]
+  },
+  "NMT_KedaiBoba_Topping": {
+    "asset": "NMT_KedaiBoba_Topping",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\kedai_boba\\NMT_KedaiBoba_Topping.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_KedaiBoba_Topping.fbx",
+    "fbx_bytes": 510076,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_KedaiBoba_Topping.glb",
+    "glb_bytes": 562276,
+    "total_tris": 2572,
+    "submeshes": [
+      {
+        "name": "NMT_KedaiBoba_Topping",
+        "verts": 1506,
+        "faces": 2572,
+        "tris": 2572,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.1,
+          -1.2,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.1,
+          1.2,
+          3.22
+        ],
+        "size_blender": [
+          4.2,
+          2.4,
+          3.22
+        ],
+        "size_roblox": [
+          4.2,
+          3.22,
+          2.4
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -2.1,
+      -1.2,
+      0.0
+    ],
+    "bbox_blender_max": [
+      2.1,
+      1.2,
+      3.22
+    ],
+    "size_roblox": [
+      4.2,
+      3.22,
+      2.4
+    ],
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Topping_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Topping_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_KedaiBoba_Topping_3Q.png"
+    ]
+  }
+}

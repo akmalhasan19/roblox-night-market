@@ -1,0 +1,33 @@
+{
+  "place": "Night Market Tycoon",
+  "placeId": 110209085425031,
+  "creatorUserId": 164191905,
+  "targetFolder": "ServerStorage.AssetTemplates.Props",
+  "uploadedAt": "2026-12-29",
+  "models": {
+    "NMT_KedaiBoba_Dispenser": { "modelId": 100700737146128, "textures": { "NMT_KedaiBoba_Dispenser": "rbxassetid://138786621804463" } },
+    "NMT_Lapak_Counter_A": { "modelId": 83959923682504, "textures": { "NMT_Lapak_Counter_A": "rbxassetid://116873084107985" } },
+    "NMT_Menu_BobaCup_A": { "modelId": 103562555795626, "textures": { "NMT_Menu_BobaCup_A_Cup": "rbxassetid://82941910395809", "NMT_Menu_BobaCup_A_Isi": "rbxassetid://76874355888996", "NMT_Menu_BobaCup_A_Tutup": "rbxassetid://110901621524442" } },
+    "NMT_Menu_EsLimun_A": { "modelId": 85635422689718, "textures": { "NMT_Menu_EsLimun_A_Aksen": "rbxassetid://118476910152410", "NMT_Menu_EsLimun_A_Gelas": "rbxassetid://99776333672676", "NMT_Menu_EsLimun_A_Isi": "rbxassetid://71221630638702" } },
+    "NMT_Menu_JagungBakar": { "modelId": 111714818721938, "textures": { "NMT_Menu_JagungBakar_Bonggol": "rbxassetid://92646625915335", "NMT_Menu_JagungBakar_Tangkai": "rbxassetid://112693628765170" } },
+    "NMT_Menu_Sate_A": { "modelId": 95552793893549, "textures": { "NMT_Menu_Sate_A_Daging": "rbxassetid://81442823526910", "NMT_Menu_Sate_A_Tusuk": "rbxassetid://107171754764711" } },
+    "NMT_Menu_Sate_B": { "modelId": 101715134834902, "textures": { "NMT_Menu_Sate_B_Daging": "rbxassetid://70841494114261", "NMT_Menu_Sate_B_Tusuk": "rbxassetid://110314273026626" } },
+    "NMT_Menu_Wok_A": { "modelId": 131193234497289, "textures": { "NMT_Menu_Wok_A_Isi": "rbxassetid://90440969515021", "NMT_Menu_Wok_A_Wajan": "rbxassetid://88835430026677" } },
+    "NMT_Prop_TrashBin": { "modelId": 106968738423357, "textures": { "NMT_Prop_TrashBin": "rbxassetid://116077100618056" }, "extraPilotImageId": 111413236002737 },
+    "NMT_SateMalam_Grill": { "modelId": 132237076459992, "textures": { "NMT_SateMalam_Grill": "rbxassetid://93143005383562" } },
+    "NMT_StreetGoal_Gong": {
+      "modelId": 106024668982932,
+      "surfaceAppearance": {
+        "NMT_StreetGoal_Gong_Cakram": { "color": "rbxassetid://122751172978639", "normal": "rbxassetid://93297597214867", "roughness": "rbxassetid://92963466425970" },
+        "NMT_StreetGoal_Gong_Rangka": { "color": "rbxassetid://97320191544458", "normal": "rbxassetid://90765252207351", "roughness": "rbxassetid://89060443029841" }
+      }
+    },
+    "NMT_StreetGoal_PapanSkor_A": {
+      "modelId": 77988889889316,
+      "surfaceAppearance": {
+        "NMT_StreetGoal_PapanSkor_A": { "color": "rbxassetid://106601134206461", "normal": "rbxassetid://107864149251280", "roughness": "rbxassetid://73120833638758" }
+      }
+    },
+    "NMT_WokApiMalam_Stove": { "modelId": 73255618596605, "textures": { "NMT_WokApiMalam_Stove": "rbxassetid://106704139417584" } }
+  }
+}

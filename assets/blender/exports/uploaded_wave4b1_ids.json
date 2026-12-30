@@ -1,0 +1,52 @@
+{
+  "place": "Night Market Tycoon",
+  "placeId": 110209085425031,
+  "creatorUserId": 164191905,
+  "targetFolder": "ServerStorage.AssetTemplates.Environment",
+  "workspaceFolder": "Workspace.Environment.Wave4B1",
+  "uploadedAt": "2026-12-30",
+  "source": "Gelombang 4B-1 Blender 5.3.1 exports (glb + baked PBR/AO textures), Open Cloud via Studio Assistant",
+  "models": {
+    "NMT_Env_GerbangPasar": {
+      "modelId": 107136201848600,
+      "status": "Approved",
+      "uploadedBackupImageIds": {
+        "NMT_Env_GerbangPasar_Struktur_color": "rbxassetid://135169742657554",
+        "NMT_Env_GerbangPasar_Lampion_color": "rbxassetid://92494757815645",
+        "NMT_Env_GerbangPasar_Papan_color": "rbxassetid://89238793002993"
+      },
+      "meshParts": {
+        "NMT_Env_GerbangPasar_Struktur": { "meshId": "rbxassetid://93130709799767", "textureId": "rbxassetid://77473978203980", "tris": 2830 },
+        "NMT_Env_GerbangPasar_Lampion":  { "meshId": "rbxassetid://72939331398753", "textureId": "rbxassetid://136524915701545", "tris": 880 },
+        "NMT_Env_GerbangPasar_Papan":    { "meshId": "rbxassetid://91995563130385", "textureId": "rbxassetid://91490666329602", "tris": 24 }
+      }
+    },
+    "NMT_Env_TiangLampuTali": {
+      "modelId": 86321754587430,
+      "status": "Approved",
+      "meshParts": {
+        "NMT_Env_TiangLampuTali_Pole":   { "meshId": "rbxassetid://135487304644418", "textureId": "rbxassetid://133220401083343", "tris": 728 },
+        "NMT_Env_TiangLampuTali_Kabel":  { "meshId": "rbxassetid://83799825743009",  "textureId": "rbxassetid://89563639126503",  "tris": 620 },
+        "NMT_Env_TiangLampuTali_Bohlam": { "meshId": "rbxassetid://131692327199069", "textureId": "rbxassetid://115862061947739", "tris": 880 }
+      }
+    },
+    "NMT_Env_RukoFasad_01": {
+      "modelId": 122396452612650,
+      "status": "Approved",
+      "uploadedBackupImageIds": {
+        "NMT_Env_RukoFasad_01_color": "rbxassetid://136524181650977"
+      },
+      "meshParts": {
+        "NMT_Env_RukoFasad_01": { "meshId": "rbxassetid://119314121616352", "textureId": "rbxassetid://130040504712189", "tris": 1528 }
+      }
+    },
+    "NMT_Env_PohonPasar_01": {
+      "modelId": 90282037422733,
+      "status": "Approved",
+      "meshParts": {
+        "NMT_Env_PohonPasar_01_Pot":  { "meshId": "rbxassetid://95729496256165",  "textureId": "rbxassetid://101277168551350", "tris": 610 },
+        "NMT_Env_PohonPasar_01_Daun": { "meshId": "rbxassetid://140123317898947", "textureId": "rbxassetid://130579656476940", "tris": 1120 }
+      }
+    }
+  }
+}

@@ -67,6 +67,16 @@ Sumber kode: `ReplicatedStorage/Shared/Palette`.
 - Tulis rencana singkat sebelum kode. Satu fitur per sesi. Jalankan playtest + baca console.
 - Setelah selesai: ringkas perubahan, risiko, dan cara mengetesnya.
 
+## Standar Permanen — 5 Skill Wajib (Mulai Sesi 31)
+Semua pembuatan aset 3D (prop kecil hingga layout map), tekstur, pencahayaan, dan aset 2D/UI (tombol, ikon, panel, badge, signage) **WAJIB** menggunakan 5 skill lokal berikut:
+1. `C:\Users\yourlilsan\.agents\skills\roblox-texture-gen` — generasi/upload seluruh tekstur 3D/PBR/permukaan (dilarang memakai/menimpa atlas lama `125391751330213`).
+2. `C:\Users\yourlilsan\.agents\skills\roblox-map` — denah map, zonasi, `AttractionPads`, batas pagar, framing horizon, dan verifikasi `prove.py`.
+3. `C:\Users\yourlilsan\.agents\skills\roblox-lighting` — atmosfer malam, `ClockTime`, sky/fog/bloom, dan budget lampu ramah mobile (`Shadows = false`).
+4. `C:\Users\yourlilsan\.agents\skills\roblox-3d-model` — seluruh aset 3D (`1 unit Blender = 1 stud Roblox`, `Unit = Stud`, `Merge Meshes = false`, `0` loose/non-manifold/boundary).
+5. `C:\Users\yourlilsan\.agents\skills\roblox-ui` — seluruh aset 2D UI (tombol, ikon, badge, frame 9-slice, signage 2D).
+
+Jika instruksi di dalam skill bertentangan dengan arsitektur terverifikasi proyek (`ModalCursorController`, `CameraModeController`, `204` prompt, `DataService`, elevasi `0.60/1.00/1.35`, target **Galaxy A16 ≥30 FPS**), pertahankan keselamatan & constraint proyek lalu catat penyesuaiannya secara transparan di laporan.
+
 ## Target place
 - Proyek ini HANYA boleh menulis ke place "Night Market Tycoon".
 - Sebelum operasi tulis apa pun: panggil list_roblox_studios, konfirmasi

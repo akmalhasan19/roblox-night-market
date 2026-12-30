@@ -1,0 +1,239 @@
+{
+  "NMT_SateMalam_Prep": {
+    "ver": 7400,
+    "bytes": 517628,
+    "usf": 1.0,
+    "models": [
+      "Mesh"
+    ],
+    "geoms": [
+      {
+        "verts": 1302,
+        "min": [
+          -2.2,
+          0.0,
+          -1.4
+        ],
+        "max": [
+          2.2,
+          3.0,
+          1.4
+        ],
+        "size": [
+          4.4,
+          3.0,
+          2.8
+        ]
+      }
+    ],
+    "embedded_videos": 1,
+    "glb_bytes": 542916
+  },
+  "NMT_SateMalam_Drink": {
+    "ver": 7400,
+    "bytes": 647964,
+    "usf": 1.0,
+    "models": [
+      "Mesh",
+      "Mesh",
+      "Mesh"
+    ],
+    "geoms": [
+      {
+        "verts": 190,
+        "min": [
+          0.28,
+          3.46,
+          -0.72
+        ],
+        "max": [
+          1.2,
+          4.212,
+          0.2
+        ],
+        "size": [
+          0.92,
+          0.752,
+          0.92
+        ]
+      },
+      {
+        "verts": 266,
+        "min": [
+          0.2,
+          3.41,
+          -0.8
+        ],
+        "max": [
+          1.28,
+          4.3,
+          0.28
+        ],
+        "size": [
+          1.08,
+          0.89,
+          1.08
+        ]
+      },
+      {
+        "verts": 1662,
+        "min": [
+          -2.0,
+          0.0,
+          -1.3
+        ],
+        "max": [
+          2.0,
+          4.615,
+          1.3
+        ],
+        "size": [
+          4.0,
+          4.615,
+          2.6
+        ]
+      }
+    ],
+    "embedded_videos": 3,
+    "glb_bytes": 687628
+  },
+  "NMT_WokApiMalam_Rack": {
+    "ver": 7400,
+    "bytes": 534348,
+    "usf": 1.0,
+    "models": [
+      "Mesh"
+    ],
+    "geoms": [
+      {
+        "verts": 1700,
+        "min": [
+          -2.8,
+          0.0,
+          -1.2
+        ],
+        "max": [
+          2.8,
+          4.135,
+          1.2
+        ],
+        "size": [
+          5.6,
+          4.135,
+          2.4
+        ]
+      }
+    ],
+    "embedded_videos": 1,
+    "glb_bytes": 571416
+  },
+  "NMT_WokApiMalam_Sauce": {
+    "ver": 7400,
+    "bytes": 490940,
+    "usf": 1.0,
+    "models": [
+      "Mesh"
+    ],
+    "geoms": [
+      {
+        "verts": 1122,
+        "min": [
+          -2.1,
+          0.0,
+          -1.4
+        ],
+        "max": [
+          2.1,
+          2.986,
+          1.4
+        ],
+        "size": [
+          4.2,
+          2.986,
+          2.8
+        ]
+      }
+    ],
+    "embedded_videos": 1,
+    "glb_bytes": 522488
+  },
+  "NMT_KedaiBoba_Pot": {
+    "ver": 7400,
+    "bytes": 786988,
+    "usf": 1.0,
+    "models": [
+      "Mesh",
+      "Mesh"
+    ],
+    "geoms": [
+      {
+        "verts": 1306,
+        "min": [
+          -1.8,
+          0.0,
+          -1.4
+        ],
+        "max": [
+          1.8,
+          3.5,
+          1.4
+        ],
+        "size": [
+          3.6,
+          3.5,
+          2.8
+        ]
+      },
+      {
+        "verts": 462,
+        "min": [
+          -0.675,
+          3.479,
+          -0.955
+        ],
+        "max": [
+          1.195,
+          4.04,
+          0.915
+        ],
+        "size": [
+          1.87,
+          0.561,
+          1.87
+        ]
+      }
+    ],
+    "embedded_videos": 2,
+    "glb_bytes": 814712
+  },
+  "NMT_KedaiBoba_Topping": {
+    "ver": 7400,
+    "bytes": 510076,
+    "usf": 1.0,
+    "models": [
+      "Mesh"
+    ],
+    "geoms": [
+      {
+        "verts": 1506,
+        "min": [
+          -2.1,
+          0.0,
+          -1.2
+        ],
+        "max": [
+          2.1,
+          3.22,
+          1.2
+        ],
+        "size": [
+          4.2,
+          3.22,
+          2.4
+        ]
+      }
+    ],
+    "embedded_videos": 1,
+    "glb_bytes": 562276
+  }
+}

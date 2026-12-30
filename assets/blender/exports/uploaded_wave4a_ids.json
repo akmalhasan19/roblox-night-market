@@ -1,0 +1,49 @@
+{
+  "place": "Night Market Tycoon",
+  "placeId": 110209085425031,
+  "creatorUserId": 164191905,
+  "targetFolder": "ServerStorage.AssetTemplates.Props",
+  "uploadedAt": "2026-12-29",
+  "source": "Gelombang 4A Blender exports (glb + textures PNG), Open Cloud via Studio Assistant",
+  "models": {
+    "NMT_SateMalam_Prep": {
+      "modelId": 72503686514540,
+      "textures": {
+        "NMT_SateMalam_Prep": "rbxassetid://115117246854828"
+      }
+    },
+    "NMT_SateMalam_Drink": {
+      "modelId": 70942875817216,
+      "textures": {
+        "NMT_SateMalam_Drink_Meja": "rbxassetid://76493111273332",
+        "NMT_SateMalam_Drink_Jar": "rbxassetid://133446844340315",
+        "NMT_SateMalam_Drink_Isi": "rbxassetid://91212670665217"
+      }
+    },
+    "NMT_WokApiMalam_Rack": {
+      "modelId": 121024343205470,
+      "textures": {
+        "NMT_WokApiMalam_Rack": "rbxassetid://132575387377543"
+      }
+    },
+    "NMT_WokApiMalam_Sauce": {
+      "modelId": 96971114407383,
+      "textures": {
+        "NMT_WokApiMalam_Sauce": "rbxassetid://92934963842622"
+      }
+    },
+    "NMT_KedaiBoba_Pot": {
+      "modelId": 127568984667394,
+      "textures": {
+        "NMT_KedaiBoba_Pot_Panci": "rbxassetid://89779833561614",
+        "NMT_KedaiBoba_Pot_Tutup": "rbxassetid://94386702090958"
+      }
+    },
+    "NMT_KedaiBoba_Topping": {
+      "modelId": 90672738554375,
+      "textures": {
+        "NMT_KedaiBoba_Topping": "rbxassetid://90634363036989"
+      }
+    }
+  }
+}

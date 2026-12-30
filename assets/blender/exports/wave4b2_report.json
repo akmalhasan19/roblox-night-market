@@ -1,0 +1,716 @@
+{
+  "NMT_Env_GerbangFestival": {
+    "asset": "NMT_Env_GerbangFestival",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_GerbangFestival.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_GerbangFestival.fbx",
+    "fbx_bytes": 1593084,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_GerbangFestival.glb",
+    "glb_bytes": 1724384,
+    "total_tris": 3420,
+    "submeshes": [
+      {
+        "name": "NMT_Env_GerbangFestival_Struktur",
+        "verts": 1150,
+        "faces": 2092,
+        "tris": 2092,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -13.887,
+          -2.66,
+          0.0
+        ],
+        "bbox_blender_max": [
+          13.887,
+          3.48,
+          20.94
+        ],
+        "size_blender": [
+          27.774,
+          6.14,
+          20.94
+        ],
+        "size_roblox": [
+          27.774,
+          20.94,
+          6.14
+        ]
+      },
+      {
+        "name": "NMT_Env_GerbangFestival_Papan",
+        "verts": 76,
+        "faces": 148,
+        "tris": 148,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -11.2,
+          -0.46,
+          11.4
+        ],
+        "bbox_blender_max": [
+          11.2,
+          0.46,
+          19.8
+        ],
+        "size_blender": [
+          22.4,
+          0.92,
+          8.4
+        ],
+        "size_roblox": [
+          22.4,
+          8.4,
+          0.92
+        ]
+      },
+      {
+        "name": "NMT_Env_GerbangFestival_Bohlam",
+        "verts": 718,
+        "faces": 1180,
+        "tris": 1180,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -11.94,
+          -2.52,
+          7.705
+        ],
+        "bbox_blender_max": [
+          11.94,
+          2.52,
+          20.1152
+        ],
+        "size_blender": [
+          23.88,
+          5.04,
+          12.4102
+        ],
+        "size_roblox": [
+          23.88,
+          12.4102,
+          5.04
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -13.887,
+      -2.66,
+      0.0
+    ],
+    "bbox_blender_max": [
+      13.887,
+      3.48,
+      20.94
+    ],
+    "size_roblox": [
+      27.774,
+      20.94,
+      6.14
+    ],
+    "inner_clearance_x": 19.6,
+    "inner_clearance_y": 11.4,
+    "sign_2d": "NMT_Sign_GerbangFestival.png",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_GerbangFestival_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_GerbangFestival_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_GerbangFestival_3Q.png"
+    ]
+  },
+  "NMT_Env_PosTiket": {
+    "asset": "NMT_Env_PosTiket",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_PosTiket.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_PosTiket.fbx",
+    "fbx_bytes": 442796,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_PosTiket.glb",
+    "glb_bytes": 449304,
+    "total_tris": 572,
+    "submeshes": [
+      {
+        "name": "NMT_Env_PosTiket_Body",
+        "verts": 338,
+        "faces": 560,
+        "tris": 560,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -3.1097,
+          -2.8113,
+          0.0
+        ],
+        "bbox_blender_max": [
+          3.1097,
+          2.8113,
+          9.8
+        ],
+        "size_blender": [
+          6.2194,
+          5.6226,
+          9.8
+        ],
+        "size_roblox": [
+          6.2194,
+          9.8,
+          5.6226
+        ]
+      },
+      {
+        "name": "NMT_Env_PosTiket_Papan",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -1.925,
+          -3.15,
+          6.13
+        ],
+        "bbox_blender_max": [
+          1.925,
+          -2.97,
+          7.31
+        ],
+        "size_blender": [
+          3.85,
+          0.18,
+          1.18
+        ],
+        "size_roblox": [
+          3.85,
+          1.18,
+          0.18
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -3.1097,
+      -3.15,
+      0.0
+    ],
+    "bbox_blender_max": [
+      3.1097,
+      2.8113,
+      9.8
+    ],
+    "size_roblox": [
+      6.2194,
+      9.8,
+      5.9613
+    ],
+    "total_budget": 1200,
+    "sign_2d": "NMT_Sign_LoketTiket.png",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PosTiket_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PosTiket_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PosTiket_3Q.png"
+    ]
+  },
+  "NMT_Env_PapanMenu": {
+    "asset": "NMT_Env_PapanMenu",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_PapanMenu.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_PapanMenu.fbx",
+    "fbx_bytes": 397532,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_PapanMenu.glb",
+    "glb_bytes": 383420,
+    "total_tris": 144,
+    "submeshes": [
+      {
+        "name": "NMT_Env_PapanMenu_Rangka",
+        "verts": 88,
+        "faces": 132,
+        "tris": 132,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -1.86,
+          -0.924,
+          0.0
+        ],
+        "bbox_blender_max": [
+          1.86,
+          0.924,
+          5.51
+        ],
+        "size_blender": [
+          3.72,
+          1.848,
+          5.51
+        ],
+        "size_roblox": [
+          3.72,
+          5.51,
+          1.848
+        ]
+      },
+      {
+        "name": "NMT_Env_PapanMenu_Papan",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -1.36,
+          -0.09,
+          1.235
+        ],
+        "bbox_blender_max": [
+          1.36,
+          0.05,
+          5.085
+        ],
+        "size_blender": [
+          2.72,
+          0.14,
+          3.85
+        ],
+        "size_roblox": [
+          2.72,
+          3.85,
+          0.14
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -1.86,
+      -0.924,
+      0.0
+    ],
+    "bbox_blender_max": [
+      1.86,
+      0.924,
+      5.51
+    ],
+    "size_roblox": [
+      3.72,
+      5.51,
+      1.848
+    ],
+    "total_budget": 400,
+    "sign_2d": "NMT_Sign_PapanMenu.png",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PapanMenu_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PapanMenu_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PapanMenu_3Q.png"
+    ]
+  },
+  "NMT_Env_PagarKeliling": {
+    "asset": "NMT_Env_PagarKeliling",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_PagarKeliling.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_PagarKeliling.fbx",
+    "fbx_bytes": 392796,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_PagarKeliling.glb",
+    "glb_bytes": 391556,
+    "total_tris": 360,
+    "submeshes": [
+      {
+        "name": "NMT_Env_PagarKeliling_Segmen",
+        "verts": 240,
+        "faces": 360,
+        "tris": 360,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -9.025,
+          -1.025,
+          0.0
+        ],
+        "bbox_blender_max": [
+          8.0,
+          1.025,
+          5.72
+        ],
+        "size_blender": [
+          17.025,
+          2.05,
+          5.72
+        ],
+        "size_roblox": [
+          17.025,
+          5.72,
+          2.05
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -9.025,
+      -1.025,
+      0.0
+    ],
+    "bbox_blender_max": [
+      8.0,
+      1.025,
+      5.72
+    ],
+    "size_roblox": [
+      17.025,
+      5.72,
+      2.05
+    ],
+    "tile_width_studs": 16.0,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PagarKeliling_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PagarKeliling_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PagarKeliling_3Q.png"
+    ]
+  },
+  "NMT_Env_PohonTengahBesar": {
+    "asset": "NMT_Env_PohonTengahBesar",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_PohonTengahBesar.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_PohonTengahBesar.fbx",
+    "fbx_bytes": 991660,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_PohonTengahBesar.glb",
+    "glb_bytes": 1106508,
+    "total_tris": 2622,
+    "submeshes": [
+      {
+        "name": "NMT_Env_PohonTengahBesar_Pot",
+        "verts": 410,
+        "faces": 704,
+        "tris": 704,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -7.8997,
+          -7.1692,
+          0.0
+        ],
+        "bbox_blender_max": [
+          7.7015,
+          7.3553,
+          15.2423
+        ],
+        "size_blender": [
+          15.6012,
+          14.5245,
+          15.2423
+        ],
+        "size_roblox": [
+          15.6012,
+          15.2423,
+          14.5245
+        ]
+      },
+      {
+        "name": "NMT_Env_PohonTengahBesar_Daun",
+        "verts": 578,
+        "faces": 1088,
+        "tris": 1088,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -11.4847,
+          -10.2809,
+          11.2696
+        ],
+        "bbox_blender_max": [
+          11.6129,
+          10.8736,
+          26.0221
+        ],
+        "size_blender": [
+          23.0976,
+          21.1545,
+          14.7525
+        ],
+        "size_roblox": [
+          23.0976,
+          14.7525,
+          21.1545
+        ]
+      },
+      {
+        "name": "NMT_Env_PohonTengahBesar_Bohlam",
+        "verts": 483,
+        "faces": 830,
+        "tris": 830,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -10.8473,
+          -10.5446,
+          14.2147
+        ],
+        "bbox_blender_max": [
+          10.8473,
+          10.5942,
+          21.8424
+        ],
+        "size_blender": [
+          21.6946,
+          21.1388,
+          7.6277
+        ],
+        "size_roblox": [
+          21.6946,
+          7.6277,
+          21.1388
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -11.4847,
+      -10.5446,
+      0.0
+    ],
+    "bbox_blender_max": [
+      11.6129,
+      10.8736,
+      26.0221
+    ],
+    "size_roblox": [
+      23.0976,
+      26.0221,
+      21.4182
+    ],
+    "total_budget": 4000,
+    "canopy_bottom_y_approx": 11.4,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PohonTengahBesar_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PohonTengahBesar_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PohonTengahBesar_3Q.png"
+    ]
+  },
+  "NMT_Env_BangkuMelingkar": {
+    "asset": "NMT_Env_BangkuMelingkar",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_BangkuMelingkar.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_BangkuMelingkar.fbx",
+    "fbx_bytes": 121164,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_BangkuMelingkar.glb",
+    "glb_bytes": 109560,
+    "total_tris": 132,
+    "submeshes": [
+      {
+        "name": "NMT_Env_BangkuMelingkar_Unit",
+        "verts": 88,
+        "faces": 132,
+        "tris": 132,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -3.2,
+          -0.72,
+          0.0
+        ],
+        "bbox_blender_max": [
+          3.2,
+          1.0948,
+          3.1011
+        ],
+        "size_blender": [
+          6.4,
+          1.8148,
+          3.1011
+        ],
+        "size_roblox": [
+          6.4,
+          3.1011,
+          1.8148
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -3.2,
+      -0.72,
+      0.0
+    ],
+    "bbox_blender_max": [
+      3.2,
+      1.0948,
+      3.1011
+    ],
+    "size_roblox": [
+      6.4,
+      3.1011,
+      1.8148
+    ],
+    "total_budget_6x": 1500,
+    "note": "Placed 6x radially around Pohon Tengah at r=9.2",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_BangkuMelingkar_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_BangkuMelingkar_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_BangkuMelingkar_3Q.png"
+    ]
+  },
+  "NMT_Env_MejaMakan": {
+    "asset": "NMT_Env_MejaMakan",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_MejaMakan.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_MejaMakan.fbx",
+    "fbx_bytes": 412028,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_MejaMakan.glb",
+    "glb_bytes": 404648,
+    "total_tris": 248,
+    "submeshes": [
+      {
+        "name": "NMT_Env_MejaMakan_Unit",
+        "verts": 160,
+        "faces": 248,
+        "tris": 248,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -3.4,
+          -2.91,
+          0.0527
+        ],
+        "bbox_blender_max": [
+          3.4,
+          2.91,
+          3.35
+        ],
+        "size_blender": [
+          6.8,
+          5.82,
+          3.2973
+        ],
+        "size_roblox": [
+          6.8,
+          3.2973,
+          5.82
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -3.4,
+      -2.91,
+      0.0527
+    ],
+    "bbox_blender_max": [
+      3.4,
+      2.91,
+      3.35
+    ],
+    "size_roblox": [
+      6.8,
+      3.2973,
+      5.82
+    ],
+    "total_budget": 1000,
+    "props": "tissue box + 2 drink cups",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_MejaMakan_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_MejaMakan_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_MejaMakan_3Q.png"
+    ]
+  },
+  "NMT_Env_TiangLampuTaman": {
+    "asset": "NMT_Env_TiangLampuTaman",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_TiangLampuTaman.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_TiangLampuTaman.fbx",
+    "fbx_bytes": 99996,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_TiangLampuTaman.glb",
+    "glb_bytes": 86272,
+    "total_tris": 196,
+    "submeshes": [
+      {
+        "name": "NMT_Env_TiangLampuTaman_Post",
+        "verts": 108,
+        "faces": 184,
+        "tris": 184,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.76,
+          -0.76,
+          0.0
+        ],
+        "bbox_blender_max": [
+          0.76,
+          0.76,
+          13.08
+        ],
+        "size_blender": [
+          1.52,
+          1.52,
+          13.08
+        ],
+        "size_roblox": [
+          1.52,
+          13.08,
+          1.52
+        ]
+      },
+      {
+        "name": "NMT_Env_TiangLampuTaman_Lentera",
+        "verts": 8,
+        "faces": 12,
+        "tris": 12,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -0.51,
+          -0.51,
+          11.0
+        ],
+        "bbox_blender_max": [
+          0.51,
+          0.51,
+          12.08
+        ],
+        "size_blender": [
+          1.02,
+          1.02,
+          1.08
+        ],
+        "size_roblox": [
+          1.02,
+          1.08,
+          1.02
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -0.76,
+      -0.76,
+      0.0
+    ],
+    "bbox_blender_max": [
+      0.76,
+      0.76,
+      13.08
+    ],
+    "size_roblox": [
+      1.52,
+      13.08,
+      1.52
+    ],
+    "total_budget": 400,
+    "cable_anchor_y": 10.65,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_TiangLampuTaman_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_TiangLampuTaman_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_TiangLampuTaman_3Q.png"
+    ]
+  }
+}

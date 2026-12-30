@@ -1,0 +1,404 @@
+{
+  "NMT_Env_GerbangPasar": {
+    "asset": "NMT_Env_GerbangPasar",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_GerbangPasar.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_GerbangPasar.fbx",
+    "fbx_bytes": 1621116,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_GerbangPasar.glb",
+    "glb_bytes": 1726104,
+    "total_tris": 3734,
+    "submeshes": [
+      {
+        "name": "NMT_Env_GerbangPasar_Struktur",
+        "verts": 1705,
+        "faces": 2830,
+        "tris": 2830,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -16.01,
+          -2.6691,
+          0.0
+        ],
+        "bbox_blender_max": [
+          16.01,
+          2.6691,
+          27.67
+        ],
+        "size_blender": [
+          32.02,
+          5.3382,
+          27.67
+        ],
+        "size_roblox": [
+          32.02,
+          27.67,
+          5.3382
+        ]
+      },
+      {
+        "name": "NMT_Env_GerbangPasar_Lampion",
+        "verts": 476,
+        "faces": 880,
+        "tris": 880,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -8.1265,
+          -1.5187,
+          13.34
+        ],
+        "bbox_blender_max": [
+          8.1268,
+          1.5187,
+          17.7431
+        ],
+        "size_blender": [
+          16.2533,
+          3.0374,
+          4.4031
+        ],
+        "size_roblox": [
+          16.2533,
+          4.4031,
+          3.0374
+        ]
+      },
+      {
+        "name": "NMT_Env_GerbangPasar_Papan",
+        "verts": 16,
+        "faces": 24,
+        "tris": 24,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -7.2,
+          -1.44,
+          18.49
+        ],
+        "bbox_blender_max": [
+          7.2,
+          1.44,
+          21.61
+        ],
+        "size_blender": [
+          14.4,
+          2.88,
+          3.12
+        ],
+        "size_roblox": [
+          14.4,
+          3.12,
+          2.88
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -16.01,
+      -2.6691,
+      0.0
+    ],
+    "bbox_blender_max": [
+      16.01,
+      2.6691,
+      27.67
+    ],
+    "size_roblox": [
+      32.02,
+      27.67,
+      5.3382
+    ],
+    "note": "Landmark gate spanning JalanUtama; pillars centered at X=+-11.0, base Y=0->1.00",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_GerbangPasar_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_GerbangPasar_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_GerbangPasar_3Q.png"
+    ]
+  },
+  "NMT_Env_TiangLampuTali": {
+    "asset": "NMT_Env_TiangLampuTali",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_TiangLampuTali.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_TiangLampuTali.fbx",
+    "fbx_bytes": 545468,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_TiangLampuTali.glb",
+    "glb_bytes": 582920,
+    "total_tris": 2228,
+    "submeshes": [
+      {
+        "name": "NMT_Env_TiangLampuTali_Pole",
+        "verts": 428,
+        "faces": 728,
+        "tris": 728,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -9.125,
+          -0.575,
+          0.0
+        ],
+        "bbox_blender_max": [
+          9.125,
+          0.575,
+          14.0
+        ],
+        "size_blender": [
+          18.25,
+          1.15,
+          14.0
+        ],
+        "size_roblox": [
+          18.25,
+          14.0,
+          1.15
+        ]
+      },
+      {
+        "name": "NMT_Env_TiangLampuTali_Kabel",
+        "verts": 364,
+        "faces": 620,
+        "tris": 620,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -7.5241,
+          -0.085,
+          9.9941
+        ],
+        "bbox_blender_max": [
+          7.5241,
+          0.085,
+          12.5494
+        ],
+        "size_blender": [
+          15.0482,
+          0.17,
+          2.5553
+        ],
+        "size_roblox": [
+          15.0482,
+          2.5553,
+          0.17
+        ]
+      },
+      {
+        "name": "NMT_Env_TiangLampuTali_Bohlam",
+        "verts": 462,
+        "faces": 880,
+        "tris": 880,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -7.8424,
+          -0.36,
+          9.67
+        ],
+        "bbox_blender_max": [
+          7.8424,
+          0.36,
+          12.1
+        ],
+        "size_blender": [
+          15.6848,
+          0.72,
+          2.43
+        ],
+        "size_roblox": [
+          15.6848,
+          2.43,
+          0.72
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -9.125,
+      -0.575,
+      0.0
+    ],
+    "bbox_blender_max": [
+      9.125,
+      0.575,
+      14.0
+    ],
+    "size_roblox": [
+      18.25,
+      14.0,
+      1.15
+    ],
+    "span_poles_x": 17.1,
+    "lowest_bulb_y_approx": 9.65,
+    "suggested_light_offset_y": 10.6,
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_TiangLampuTali_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_TiangLampuTali_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_TiangLampuTali_3Q.png"
+    ]
+  },
+  "NMT_Env_RukoFasad_01": {
+    "asset": "NMT_Env_RukoFasad_01",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_RukoFasad_01.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_RukoFasad_01.fbx",
+    "fbx_bytes": 1689004,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_RukoFasad_01.glb",
+    "glb_bytes": 1743072,
+    "total_tris": 1528,
+    "submeshes": [
+      {
+        "name": "NMT_Env_RukoFasad_01",
+        "verts": 942,
+        "faces": 1528,
+        "tris": 1528,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -8.09,
+          -5.49,
+          0.0
+        ],
+        "bbox_blender_max": [
+          8.09,
+          5.0115,
+          19.825
+        ],
+        "size_blender": [
+          16.18,
+          10.5015,
+          19.825
+        ],
+        "size_roblox": [
+          16.18,
+          19.825,
+          10.5015
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -8.09,
+      -5.49,
+      0.0
+    ],
+    "bbox_blender_max": [
+      8.09,
+      5.0115,
+      19.825
+    ],
+    "size_roblox": [
+      16.18,
+      19.825,
+      10.5015
+    ],
+    "tile_width_studs": 16.0,
+    "note": "Zero dynamic lights; warm window glow baked into ColorMap",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_RukoFasad_01_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_RukoFasad_01_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_RukoFasad_01_3Q.png"
+    ]
+  },
+  "NMT_Env_PohonPasar_01": {
+    "asset": "NMT_Env_PohonPasar_01",
+    "blend": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\environment\\NMT_Env_PohonPasar_01.blend",
+    "fbx": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\NMT_Env_PohonPasar_01.fbx",
+    "fbx_bytes": 847996,
+    "glb": "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\exports\\glb\\NMT_Env_PohonPasar_01.glb",
+    "glb_bytes": 920828,
+    "total_tris": 1730,
+    "submeshes": [
+      {
+        "name": "NMT_Env_PohonPasar_01_Pot",
+        "verts": 355,
+        "faces": 610,
+        "tris": 610,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -2.4687,
+          -1.9596,
+          0.0
+        ],
+        "bbox_blender_max": [
+          2.6558,
+          2.3561,
+          9.8309
+        ],
+        "size_blender": [
+          5.1245,
+          4.3157,
+          9.8309
+        ],
+        "size_roblox": [
+          5.1245,
+          9.8309,
+          4.3157
+        ]
+      },
+      {
+        "name": "NMT_Env_PohonPasar_01_Daun",
+        "verts": 588,
+        "faces": 1120,
+        "tris": 1120,
+        "loose_verts": 0,
+        "loose_edges": 0,
+        "non_manifold": 0,
+        "boundary": 0,
+        "bbox_blender_min": [
+          -4.0913,
+          -3.5452,
+          7.7248
+        ],
+        "bbox_blender_max": [
+          4.4366,
+          3.9066,
+          14.142
+        ],
+        "size_blender": [
+          8.5279,
+          7.4518,
+          6.4172
+        ],
+        "size_roblox": [
+          8.5279,
+          6.4172,
+          7.4518
+        ]
+      }
+    ],
+    "bbox_blender_min": [
+      -4.0913,
+      -3.5452,
+      0.0
+    ],
+    "bbox_blender_max": [
+      4.4366,
+      3.9066,
+      14.142
+    ],
+    "size_roblox": [
+      8.5279,
+      14.142,
+      7.4518
+    ],
+    "canopy_bottom_y_approx": 7.7,
+    "note": "Zero alpha cards; _Pot solid collision Box, _Daun CanCollide=false CastShadow=false",
+    "previews": [
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PohonPasar_01_Front.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PohonPasar_01_Back.png",
+      "c:\\Users\\yourlilsan\\roblox-night-market\\assets\\blender\\previews\\NMT_Env_PohonPasar_01_3Q.png"
+    ]
+  }
+}
